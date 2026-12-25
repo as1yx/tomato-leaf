@@ -1,0 +1,7 @@
+﻿image,source_path,source_label,leaf_id,label,model_label,model_score_unhealthy
+images/17e4364bb15c2b531ae9.jpg,raw/color/Tomato___healthy/66778100-7006-4592-9704-90ea0d7131dd___RS_HL 9740.JPG,Tomato___healthy,official:Tomato___healthy:::188.0,0,1,0.4128240941299487
+images/76d429d06239f7ebebfc.jpg,raw/color/Tomato___healthy/0d932b2a-584e-4971-8590-70c5f0a049cf___RS_HL 9739.JPG,Tomato___healthy,official:Tomato___healthy:::188.0,0,1,0.41284612056616193
+images/526fa14d9f27b38f45ad.jpg,raw/color/Tomato___healthy/977bcf65-3e68-4be3-bb8a-4a860a6fef9d___RS_HL 9986.JPG,Tomato___healthy,official:Tomato___healthy:::248.0,0,1,0.3816904944785995
+images/aed6ad233a901066b535.jpg,raw/color/Tomato___healthy/38670ac4-67ad-4b00-a37b-3fb82d58aa86___RS_HL 9762.JPG,Tomato___healthy,official:Tomato___healthy:::194.0,0,1,0.45383331276140315
+images/9e03ee7ff02051300659.jpg,raw/color/Tomato___Target_Spot/2a1190a6-0661-4066-a05d-2b6486788f10___Com.G_TgS_FL 8239.JPG,Tomato___Target_Spot,filename:Tomato___Target_Spot:2a1190a6-0661-4066-a05d-2b6486788f10___com.g_tgs_fl 8239,1,0,0.36670641786983565
+images/2a4fe9ddc079fb1a98e1.jpg,raw/color/Tomato___Target_Spot/70ff96c1-499a-4e6e-b5ef-5ad0e40c18d5___Com.G_TgS_FL 0665.JPG,Tomato___Target_Spot,filename:Tomato___Target_Spot:70ff96c1-499a-4e6e-b5ef-5ad0e40c18d5___com.g_tgs_fl 0665,1,0,0.35790173702125105

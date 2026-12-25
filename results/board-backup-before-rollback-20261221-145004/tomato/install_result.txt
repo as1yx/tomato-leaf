@@ -1,0 +1,1 @@
+CanMV image self-test and KPU test passed. Startup installed.

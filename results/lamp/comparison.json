@@ -1,0 +1,140 @@
+{
+  "baseline": {
+    "param_count": 2226434,
+    "onnx_bytes": 8878611,
+    "kmodel_bytes": 2668376,
+    "kmodel_sha256": "4cff63265cbd63da48ece5501b22baf2ce5aec99b0bd016e7a7840a37bbb0906",
+    "live": {
+      "upper_liveness_estimate": 9633800,
+      "at": "/features/features.2/conv/conv.0/conv.0.2/Clip",
+      "conv_ops": 52
+    },
+    "float_test": {
+      "tn": 279,
+      "fp": 51,
+      "fn": 27,
+      "tp": 3282,
+      "n": 3639,
+      "macro_f1": 0.9328075198990984,
+      "recall_unhealthy": 0.9918404351767905,
+      "accuracy": 0.9785655399835119,
+      "specificity": 0.8454545454545455,
+      "threshold": 0.3
+    },
+    "ort": {
+      "peak_increase": 32075776,
+      "private_increase": 29229056
+    },
+    "sim": {
+      "peak_increase": 8572928,
+      "private_increase": 4161536
+    },
+    "sim_val": {
+      "tn": 13,
+      "fp": 5,
+      "fn": 0,
+      "tp": 18,
+      "n": 36,
+      "macro_f1": 0.8583792289535799,
+      "recall_unhealthy": 1.0,
+      "accuracy": 0.8611111111111112,
+      "specificity": 0.7222222222222222,
+      "threshold": 0.3
+    },
+    "sim_test": {
+      "tn": 56,
+      "fp": 16,
+      "fn": 1,
+      "tp": 71,
+      "n": 144,
+      "macro_f1": 0.8806494076349276,
+      "recall_unhealthy": 0.9861111111111112,
+      "accuracy": 0.8819444444444444,
+      "specificity": 0.7777777777777778,
+      "threshold": 0.3
+    },
+    "float_subset": {
+      "tn": 59,
+      "fp": 13,
+      "fn": 1,
+      "tp": 71,
+      "n": 144,
+      "macro_f1": 0.9020979020979021,
+      "recall_unhealthy": 0.9861111111111112,
+      "accuracy": 0.9027777777777778,
+      "specificity": 0.8194444444444444,
+      "threshold": 0.3
+    },
+    "flips": 3,
+    "delta_mae": 0.046725458365190424
+  },
+  "quantized": {
+    "param_count": 1418690,
+    "onnx_bytes": 5662801,
+    "kmodel_bytes": 1775912,
+    "kmodel_sha256": "473c7483c5462511a63af4ffd953c61098a6cc0c0ea2f27ab38b81e05a522300",
+    "live": {
+      "upper_liveness_estimate": 9633800,
+      "at": "/features/features.2/conv/conv.0/conv.0.2/Clip",
+      "conv_ops": 52
+    },
+    "float_test": {
+      "tn": 326,
+      "fp": 4,
+      "fn": 2,
+      "tp": 3307,
+      "n": 3639,
+      "macro_f1": 0.9949875572778446,
+      "recall_unhealthy": 0.9993955877908733,
+      "accuracy": 0.998351195383347,
+      "specificity": 0.9878787878787879,
+      "threshold": 0.38
+    },
+    "ort": {
+      "peak_increase": 25550848,
+      "private_increase": 25722880
+    },
+    "sim": {
+      "peak_increase": 6758400,
+      "private_increase": 3276800
+    },
+    "sim_val": {
+      "tn": 18,
+      "fp": 0,
+      "fn": 0,
+      "tp": 18,
+      "n": 36,
+      "macro_f1": 1.0,
+      "recall_unhealthy": 1.0,
+      "accuracy": 1.0,
+      "specificity": 1.0,
+      "threshold": 0.38
+    },
+    "sim_test": {
+      "tn": 71,
+      "fp": 1,
+      "fn": 0,
+      "tp": 72,
+      "n": 144,
+      "macro_f1": 0.9930552206414276,
+      "recall_unhealthy": 1.0,
+      "accuracy": 0.9930555555555556,
+      "specificity": 0.9861111111111112,
+      "threshold": 0.38
+    },
+    "float_subset": {
+      "tn": 71,
+      "fp": 1,
+      "fn": 0,
+      "tp": 72,
+      "n": 144,
+      "macro_f1": 0.9930552206414276,
+      "recall_unhealthy": 1.0,
+      "accuracy": 0.9930555555555556,
+      "specificity": 0.9861111111111112,
+      "threshold": 0.38
+    },
+    "flips": 0,
+    "delta_mae": 0.015901609532815705
+  }
+}

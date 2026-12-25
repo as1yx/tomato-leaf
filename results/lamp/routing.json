@@ -1,0 +1,16 @@
+{
+  "stage_1_onnx": [
+    {
+      "p_unhealthy": 0.039730463087489086,
+      "health": "healthy",
+      "symptom": "skipped"
+    },
+    {
+      "p_unhealthy": 0.9960985664980809,
+      "health": "unhealthy",
+      "symptom": "pending_no_model"
+    }
+  ],
+  "mock_stage2_route_checks": 4,
+  "real_stage2": false
+}

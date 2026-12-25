@@ -1,0 +1,1 @@
+print('TOMATO_BOARD_CHECK')

@@ -1,0 +1,62 @@
+[
+  {
+    "input": "check_0_0.bin",
+    "simulator": {
+      "label": 0,
+      "score_unhealthy": 0.11085559492526088,
+      "status": "ok"
+    },
+    "onnx": {
+      "label": 0,
+      "score_unhealthy": 0.0722999428187425,
+      "status": "ok"
+    },
+    "score_delta": 0.03855565210651839,
+    "labels_match": true
+  },
+  {
+    "input": "check_0_1.bin",
+    "simulator": {
+      "label": 0,
+      "score_unhealthy": 0.11531158031498771,
+      "status": "ok"
+    },
+    "onnx": {
+      "label": 0,
+      "score_unhealthy": 0.09973690097327935,
+      "status": "ok"
+    },
+    "score_delta": 0.015574679341708364,
+    "labels_match": true
+  },
+  {
+    "input": "check_1_0.bin",
+    "simulator": {
+      "label": 1,
+      "score_unhealthy": 0.985468477364245,
+      "status": "ok"
+    },
+    "onnx": {
+      "label": 1,
+      "score_unhealthy": 0.9962023733516701,
+      "status": "ok"
+    },
+    "score_delta": 0.010733895987425024,
+    "labels_match": true
+  },
+  {
+    "input": "check_1_1.bin",
+    "simulator": {
+      "label": 1,
+      "score_unhealthy": 0.9830525779477379,
+      "status": "ok"
+    },
+    "onnx": {
+      "label": 1,
+      "score_unhealthy": 0.992348293437323,
+      "status": "ok"
+    },
+    "score_delta": 0.009295715489585077,
+    "labels_match": true
+  }
+]

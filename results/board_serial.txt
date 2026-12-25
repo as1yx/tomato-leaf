@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+
+  File "<stdin>", line 36, in install
+
+  File "/sdcard/tomato/self_test.py", line 19, in run
+
+  File "/sdcard/tomato/meter.py", line 33, in measure
+
+AttributeError: 'Image' object has no attribute 'and_'
+
+measured {'leaf_px': 39600, 'status': 'ok', 'green_pct': 49.49495, 'green_px': 19600}
+
+CanMV meter, framing, label and CSV self-test passed
+
+Traceback (most recent call last):
+
+  File "<stdin>", line 42, in install
+
+  File "/sdcard/tomato/static_check.py", line 12, in run
+
+  File "/sdcard/tomato/classifier.py", line 25, in __init__
+
+AttributeError: 'ai2d' object has no attribute 'set_ai2d_dtype'
+
+measured {'leaf_px': 39600, 'status': 'ok', 'green_pct': 49.49495, 'green_px': 19600}
+
+CanMV meter, framing, label and CSV self-test passed
+
+{"labels_match": true, "input": "check_0_0.bin", "score_delta": 0.03855565, "onnx": {"score_unhealthy": 0.07229995, "status": "ok", "label": 0}, "kpu": {"status": "ok", "label": 0, "score_unhealthy": 0.1108556}}
+
+{"labels_match": true, "input": "check_0_1.bin", "score_delta": 0.01557468, "onnx": {"score_unhealthy": 0.0997369, "status": "ok", "label": 0}, "kpu": {"status": "ok", "label": 0, "score_unhealthy": 0.1153116}}
+
+{"labels_match": true, "input": "check_1_0.bin", "score_delta": 0.01073408, "onnx": {"score_unhealthy": 0.9962026, "status": "ok", "label": 1}, "kpu": {"status": "ok", "label": 1, "score_unhealthy": 0.9854685}}
+
+{"labels_match": true, "input": "check_1_1.bin", "score_delta": 0.009295821, "onnx": {"score_unhealthy": 0.9923485, "status": "ok", "label": 1}, "kpu": {"status": "ok", "label": 1, "score_unhealthy": 0.9830526}}
+
+TOMATO_PREPROCESS_OK {'status': 'ok', 'label': 1, 'score_unhealthy': 0.7484443}
+
+TOMATO_INSTALL_OK
+
+find sensor gc2093_csi2, type 10, output 1280x960@90
+
+vb common pool count 3
+
+sensor(0), mode 0, buffer_num 4, buffer_size 0
+
+TOMATO_LIVE mobilenetv2-0336213e5cee too_small 220
+
+TOMATO_LOG_OK bf5b08067334585e 10 reframe
+

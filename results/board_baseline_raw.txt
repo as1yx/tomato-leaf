@@ -1,0 +1,320 @@
+exec(open('/sdcard/tomato/manual_probe.py').read())
+find sensor gc2093_csi2, type 10, output 1280x960@90
+vb common pool count 3
+sensor(0), mode 0, buffer_num 4, buffer_size 0
+PROBE 1 2322 capture begin 3916320
+PROBE 1 2328 capture end 3915232
+PROBE 1 2445 analysis end reframe 3912736
+PROBE 1 2564 render end 3912736
+PROBE 1 2571 show end 3909376
+TOMATO_LIVE mobilenetv2-0336213e5cee overfull 252
+PROBE 2 2576 capture begin 3956736
+PROBE 2 2582 capture end 3955648
+PROBE 2 2735 analysis end ok 3949152
+PROBE 2 2875 render end 3948960
+PROBE 2 2881 show end 3947264
+PROBE 3 2899 capture begin 3956672
+PROBE 3 2906 capture end 3955584
+PROBE 3 3025 analysis end reframe 3953088
+PROBE 3 3031 render end 3953088
+PROBE 3 3036 show end 3951392
+PROBE 4 3041 capture begin 3956736
+PROBE 4 3047 capture end 3955648
+PROBE 4 3201 analysis end ok 3949152
+PROBE 4 3206 render end 3948960
+PROBE 4 3211 show end 3947264
+PROBE 5 3230 capture begin 3956672
+PROBE 5 3238 capture end 3955584
+PROBE 5 3355 analysis end reframe 3953088
+PROBE 5 3359 render end 3953088
+PROBE 5 3366 show end 3951392
+PROBE 6 3370 capture begin 3956736
+PROBE 6 3377 capture end 3955648
+PROBE 6 3526 analysis end ok 3949152
+PROBE 6 3531 render end 3948960
+PROBE 6 3537 show end 3947264
+PROBE 7 3555 capture begin 3956672
+PROBE 7 3562 capture end 3955584
+PROBE 7 3676 analysis end reframe 3953088
+PROBE 7 3680 render end 3953088
+PROBE 7 3687 show end 3951392
+PROBE 8 3691 capture begin 3956736
+PROBE 8 3698 capture end 3955648
+PROBE 8 3844 analysis end ok 3949152
+PROBE 8 3849 render end 3948960
+PROBE 8 3854 show end 3947264
+PROBE 9 3873 capture begin 3956672
+PROBE 9 3880 capture end 3955584
+PROBE 9 3996 analysis end reframe 3953088
+PROBE 9 4000 render end 3953088
+PROBE 9 4006 show end 3951392
+PROBE 10 4010 capture begin 3956736
+PROBE 10 4017 capture end 3955648
+PROBE 10 4167 analysis end ok 3949152
+PROBE 10 4172 render end 3948960
+PROBE 10 4177 show end 3947264
+PROBE 11 4196 capture begin 3956672
+PROBE 11 4204 capture end 3955584
+PROBE 11 4321 analysis end reframe 3953088
+PROBE 11 4325 render end 3953088
+PROBE 11 4332 show end 3951392
+PROBE 12 4336 capture begin 3956736
+PROBE 12 4344 capture end 3955648
+PROBE 12 4494 analysis end ok 3949152
+PROBE 12 4499 render end 3948960
+PROBE 12 4505 show end 3947264
+PROBE 13 4526 capture begin 3956672
+PROBE 13 4532 capture end 3955584
+PROBE 13 4647 analysis end reframe 3953088
+PROBE 13 4653 render end 3953088
+PROBE 13 4658 show end 3951392
+PROBE 14 4665 capture begin 3956736
+PROBE 14 4670 capture end 3955648
+PROBE 14 4821 analysis end ok 3949152
+PROBE 14 4826 render end 3948960
+PROBE 14 4832 show end 3947264
+PROBE 15 4852 capture begin 3956672
+PROBE 15 4859 capture end 3955584
+PROBE 15 4971 analysis end reframe 3953088
+PROBE 15 4977 render end 3953088
+PROBE 15 4982 show end 3951392
+PROBE 16 4989 capture begin 3956736
+PROBE 16 4994 capture end 3955648
+PROBE 16 5145 analysis end ok 3949152
+PROBE 16 5150 render end 3948960
+PROBE 16 5155 show end 3947264
+PROBE 17 5177 capture begin 3956672
+PROBE 17 5183 capture end 3955584
+PROBE 17 5296 analysis end reframe 3953088
+PROBE 17 5301 render end 3953088
+PROBE 17 5308 show end 3951392
+PROBE 18 5313 capture begin 3956736
+PROBE 18 5319 capture end 3955648
+PROBE 18 5468 analysis end ok 3949152
+PROBE 18 5473 render end 3948960
+PROBE 18 5479 show end 3947264
+PROBE 19 5500 capture begin 3956672
+PROBE 19 5506 capture end 3955584
+PROBE 19 5620 analysis end reframe 3953088
+PROBE 19 5625 render end 3953088
+PROBE 19 5633 show end 3951392
+PROBE 20 5637 capture begin 3956736
+PROBE 20 5643 capture end 3955648
+PROBE 20 5792 analysis end ok 3949152
+PROBE 20 5797 render end 3948960
+PROBE 20 5803 show end 3947264
+PROBE 21 5824 capture begin 3956672
+PROBE 21 5830 capture end 3955584
+PROBE 21 5945 analysis end reframe 3953088
+PROBE 21 5949 render end 3953088
+PROBE 21 5957 show end 3951392
+PROBE 22 5961 capture begin 3956736
+PROBE 22 5968 capture end 3955648
+PROBE 22 6118 analysis end ok 3949152
+PROBE 22 6122 render end 3948960
+PROBE 22 6128 show end 3947264
+PROBE 23 6149 capture begin 3956672
+PROBE 23 6155 capture end 3955584
+PROBE 23 6270 analysis end reframe 3953088
+PROBE 23 6277 render end 3953088
+PROBE 23 6282 show end 3951392
+PROBE 24 6287 capture begin 3956736
+PROBE 24 6293 capture end 3955648
+PROBE 24 6443 analysis end ok 3949152
+PROBE 24 6449 render end 3948960
+PROBE 24 6454 show end 3947264
+PROBE 25 6475 capture begin 3956672
+PROBE 25 6481 capture end 3955584
+PROBE 25 6596 analysis end reframe 3953088
+PROBE 25 6603 render end 3953088
+PROBE 25 6608 show end 3951392
+PROBE 26 6613 capture begin 3956736
+PROBE 26 6619 capture end 3955648
+PROBE 26 6768 analysis end ok 3949152
+PROBE 26 6774 render end 3948960
+PROBE 26 6779 show end 3947264
+PROBE 27 6800 capture begin 3956672
+PROBE 27 6806 capture end 3955584
+PROBE 27 6923 analysis end reframe 3953088
+PROBE 27 6928 render end 3953088
+PROBE 27 6934 show end 3951392
+PROBE 28 6938 capture begin 3956736
+PROBE 28 6944 capture end 3955648
+PROBE 28 7094 analysis end ok 3949152
+PROBE 28 7099 render end 3948960
+PROBE 28 7104 show end 3947264
+PROBE 29 7126 capture begin 3956672
+PROBE 29 7132 capture end 3955584
+PROBE 29 7249 analysis end reframe 3953088
+PROBE 29 7253 render end 3953088
+PROBE 29 7259 show end 3951392
+PROBE 30 7263 capture begin 3956736
+PROBE 30 7270 capture end 3955648
+PROBE 30 7418 analysis end ok 3949152
+PROBE 30 7423 render end 3948960
+PROBE 30 7431 show end 3947264
+PROBE 31 7449 capture begin 3956672
+PROBE 31 7455 capture end 3955584
+PROBE 31 7573 analysis end reframe 3953088
+PROBE 31 7577 render end 3953088
+PROBE 31 7583 show end 3951392
+PROBE 32 7588 capture begin 3956736
+PROBE 32 7594 capture end 3955648
+PROBE 32 7744 analysis end ok 3949152
+PROBE 32 7749 render end 3948960
+PROBE 32 7756 show end 3947264
+PROBE 33 7774 capture begin 3956672
+PROBE 33 7781 capture end 3955584
+PROBE 33 7898 analysis end reframe 3953088
+PROBE 33 7903 render end 3953088
+PROBE 33 7908 show end 3951392
+PROBE 34 7913 capture begin 3956736
+PROBE 34 7919 capture end 3955648
+PROBE 34 8069 analysis end ok 3949152
+PROBE 34 8073 render end 3948960
+PROBE 34 8081 show end 3947264
+PROBE 35 8100 capture begin 3956672
+PROBE 35 8106 capture end 3955584
+PROBE 35 8223 analysis end reframe 3953088
+PROBE 35 8228 render end 3953088
+PROBE 35 8233 show end 3951392
+PROBE 36 8238 capture begin 3956736
+PROBE 36 8244 capture end 3955648
+PROBE 36 8394 analysis end ok 3949152
+PROBE 36 8401 render end 3948960
+PROBE 36 8407 show end 3947264
+PROBE 37 8425 capture begin 3956672
+PROBE 37 8431 capture end 3955584
+PROBE 37 8548 analysis end reframe 3953088
+PROBE 37 8553 render end 3953088
+PROBE 37 8558 show end 3951392
+PROBE 38 8564 capture begin 3956736
+PROBE 38 8569 capture end 3955648
+PROBE 38 8719 analysis end ok 3949152
+PROBE 38 8726 render end 3948960
+PROBE 38 8731 show end 3947264
+PROBE 39 8751 capture begin 3956672
+PROBE 39 8756 capture end 3955584
+PROBE 39 8874 analysis end reframe 3953088
+PROBE 39 8879 render end 3953088
+PROBE 39 8885 show end 3951392
+PROBE 40 8889 capture begin 3956736
+PROBE 40 8895 capture end 3955648
+PROBE 40 9044 analysis end ok 3949152
+PROBE 40 9051 render end 3948960
+PROBE 40 9056 show end 3947264
+PROBE 41 9076 capture begin 3956672
+PROBE 41 9082 capture end 3955584
+PROBE 41 9200 analysis end reframe 3953088
+PROBE 41 9204 render end 3953088
+PROBE 41 9210 show end 3951392
+PROBE 42 9214 capture begin 3956736
+PROBE 42 9221 capture end 3955648
+PROBE 42 9372 analysis end ok 3949152
+PROBE 42 9376 render end 3948960
+PROBE 42 9382 show end 3947264
+PROBE 43 9401 capture begin 3956672
+PROBE 43 9408 capture end 3955584
+PROBE 43 9525 analysis end reframe 3953088
+PROBE 43 9529 render end 3953088
+PROBE 43 9535 show end 3951392
+PROBE 44 9539 capture begin 3956736
+PROBE 44 9546 capture end 3955648
+PROBE 44 9695 analysis end ok 3949152
+PROBE 44 9700 render end 3948960
+PROBE 44 9706 show end 3947264
+PROBE 45 9725 capture begin 3956672
+PROBE 45 9731 capture end 3955584
+PROBE 45 9848 analysis end reframe 3953088
+PROBE 45 9853 render end 3953088
+PROBE 45 9859 show end 3951392
+PROBE 46 9864 capture begin 3956736
+PROBE 46 9870 capture end 3955648
+PROBE 46 10022 analysis end ok 3949152
+PROBE 46 10027 render end 3948960
+PROBE 46 10033 show end 3947264
+PROBE 47 10051 capture begin 3956672
+PROBE 47 10057 capture end 3955584
+PROBE 47 10174 analysis end reframe 3953088
+PROBE 47 10180 render end 3953088
+PROBE 47 10185 show end 3951392
+PROBE 48 10189 capture begin 3956736
+PROBE 48 10196 capture end 3955648
+PROBE 48 10347 analysis end ok 3949152
+PROBE 48 10351 render end 3948960
+PROBE 48 10358 show end 3947264
+PROBE 49 10377 capture begin 3956672
+PROBE 49 10383 capture end 3955584
+PROBE 49 10500 analysis end reframe 3953088
+PROBE 49 10505 render end 3953088
+PROBE 49 10511 show end 3951392
+PROBE 50 10516 capture begin 3956736
+PROBE 50 10521 capture end 3955648
+PROBE 50 10673 analysis end ok 3949152
+PROBE 50 10679 render end 3948960
+PROBE 50 10684 show end 3947264
+PROBE 51 10703 capture begin 3956672
+PROBE 51 10708 capture end 3955584
+PROBE 51 10825 analysis end reframe 3953088
+PROBE 51 10831 render end 3953088
+PROBE 51 10836 show end 3951392
+PROBE 52 10841 capture begin 3956736
+PROBE 52 10846 capture end 3955648
+PROBE 52 10998 analysis end ok 3949152
+PROBE 52 11003 render end 3948960
+PROBE 52 11009 show end 3947264
+PROBE 53 11028 capture begin 3956672
+PROBE 53 11033 capture end 3955584
+PROBE 53 11150 analysis end reframe 3953088
+PROBE 53 11155 render end 3953088
+PROBE 53 11161 show end 3951392
+PROBE 54 11166 capture begin 3956736
+PROBE 54 11171 capture end 3955648
+PROBE 54 11324 analysis end ok 3949152
+PROBE 54 11329 render end 3948960
+PROBE 54 11334 show end 3947264
+PROBE 55 11353 capture begin 3956672
+PROBE 55 11361 capture end 3955584
+PROBE 55 11476 analysis end reframe 3953088
+PROBE 55 11481 render end 3953088
+PROBE 55 11486 show end 3951392
+PROBE 56 11491 capture begin 3956736
+PROBE 56 11496 capture end 3955648
+PROBE 56 11648 analysis end ok 3949152
+PROBE 56 11653 render end 3948960
+PROBE 56 11658 show end 3947264
+PROBE 57 11677 capture begin 3956672
+PROBE 57 11685 capture end 3955584
+PROBE 57 11800 analysis end reframe 3953088
+PROBE 57 11805 render end 3953088
+PROBE 57 11811 show end 3951392
+PROBE 58 11815 capture begin 3956736
+PROBE 58 11821 capture end 3955648
+PROBE 58 11973 analysis end ok 3949152
+PROBE 58 11978 render end 3948960
+PROBE 58 11984 show end 3947264
+PROBE 59 12002 capture begin 3956672
+PROBE 59 12011 capture end 3955584
+PROBE 59 12129 analysis end reframe 3953088
+PROBE 59 12134 render end 3953088
+PROBE 59 12140 show end 3951392
+PROBE 60 12144 capture begin 3956736
+PROBE 60 12152 capture end 3955648
+PROBE 60 12302 analysis end ok 3949152
+PROBE 60 12306 render end 3948960
+PROBE 60 12313 show end 3947264
+PROBE 61 12334 capture begin 3956672
+PROBE 61 12339 capture end 3955584
+PROBE 61 12453 analysis end reframe 3953088
+PROBE 61 12458 render end 3953088
+PROBE 61 12465 show end 3951392
+PROBE 61 12468 log begin 3951328
+PROBE 61 12503 log end 3947968
+TOMATO_LOG_OK bf5b08067334585e 10 reframe
+PROBE 62 12510 capture begin 3956736
+PROBE 62 12515 capture end 3955648
+PROBE 62 12669 analysis end ok 3949152
+PROBE 62 12674 render end 3948960
+PROBE 62 12681 show end 3947264
+PROBE 63 12686 capture begin 3956672
+PROBE 63 12692 capture end 3955584

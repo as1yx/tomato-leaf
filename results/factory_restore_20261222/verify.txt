@@ -1,0 +1,12 @@
+MPY: soft reboot
+CanMV 0295137e6(based on Micropython e00a144) on 2025-07-31; k230d_canmv_atk_dnk230d with K230D
+ROOT ['CanMV Sample', 'examples', 'libs', 'main.py', 'micropython', 'res', 'revision.txt', 'backup_app_20261222']
+RESET_API True
+main.py 8622 5ed59d4300216e11babbf4921969e947b6fde066d713f21e2dde75b921a34e50
+missing bad_main.py [Errno 2] ENOENT
+missing boot.py [Errno 2] ENOENT
+CanMV Sample/main.py 202211 6f07c109557509a7db788de4ec49bebda9600a5f25784fc6831965bc62b1e9db
+examples/kmodel/face_detection_320.kmodel 584576 
+examples/utils/prior_data_320.bin 67200 
+CanMV Sample/APP/icons/app_icon_90x90_clock.png 6091 
+TOMATO_COMMAND_DONE

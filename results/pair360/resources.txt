@@ -1,0 +1,15 @@
+board command did not finish:
+CHECK IMPORTS
+IMPORTS OK
+examples/kmodel/hand_det.kmodel 5976920
+examples/kmodel/handkp_det.kmodel 26863312
+examples/kmodel/face_detection_320.kmodel 584576
+examples/utils/five.bin 640000
+examples/utils/fist.bin 640000
+examples/utils/shear.bin 640000
+examples/utils/prior_data_320.bin 67200
+PROBE_CAMERA
+Traceback (most recent call last):
+  File "<stdin>", line 14, in <module>
+  File "media/sensor.py", line 1, in __init__
+RuntimeError: Can not found sensor on 2

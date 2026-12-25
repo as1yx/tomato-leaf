@@ -1,0 +1,66 @@
+[
+  {
+    "input": "check_0_0.bin",
+    "source": "raw/color/Tomato___healthy/5b626f17-8c30-4b6e-bd66-8da2b7476326___RS_HL 9851.JPG",
+    "expected": {
+      "label": 0,
+      "score_unhealthy": 0.039730463087489086,
+      "status": "ok"
+    },
+    "simulated": {
+      "label": 0,
+      "score_unhealthy": 0.060584946837413244,
+      "status": "ok"
+    },
+    "absolute_delta": 0.020854483749924158,
+    "pass": true
+  },
+  {
+    "input": "check_0_1.bin",
+    "source": "raw/color/Tomato___healthy/98f3de1f-2505-4e4b-94ad-fb16f66f27d8___RS_HL 9852.JPG",
+    "expected": {
+      "label": 0,
+      "score_unhealthy": 0.04047192249980715,
+      "status": "ok"
+    },
+    "simulated": {
+      "label": 0,
+      "score_unhealthy": 0.04818153659184208,
+      "status": "ok"
+    },
+    "absolute_delta": 0.007709614092034932,
+    "pass": true
+  },
+  {
+    "input": "check_1_0.bin",
+    "source": "raw/color/Tomato___Early_blight/cc822ace-0411-4ff9-b040-3670031c6467___RS_Erly.B 7553.JPG",
+    "expected": {
+      "label": 1,
+      "score_unhealthy": 0.9960985664980809,
+      "status": "ok"
+    },
+    "simulated": {
+      "label": 1,
+      "score_unhealthy": 0.9945835884502476,
+      "status": "ok"
+    },
+    "absolute_delta": 0.001514978047833293,
+    "pass": true
+  },
+  {
+    "input": "check_1_1.bin",
+    "source": "raw/color/Tomato___Early_blight/d98cdabc-9183-4829-aa46-d40538d25462___RS_Erly.B 7554.JPG",
+    "expected": {
+      "label": 1,
+      "score_unhealthy": 0.9896032336564095,
+      "status": "ok"
+    },
+    "simulated": {
+      "label": 1,
+      "score_unhealthy": 0.9858003197936877,
+      "status": "ok"
+    },
+    "absolute_delta": 0.0038029138627218018,
+    "pass": true
+  }
+]

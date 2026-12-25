@@ -1,0 +1,61 @@
+Waiting for RESET
+D:\K230D-codex\results\pair360\fps_fast_20261223_104208.csv
+find sensor gc2093_csi2, type 10, output 1280x960@90
+DETECTED 2 1280 960 60
+vb common pool count 4
+sensor(0), mode 0, buffer_num 4, buffer_size 0
+1  waiting 0 0
+USB_FRAME 1 (640, 480) 0
+4 4.539 lesion 1 1
+20 8.732 lesion 1 1
+32 8.275 lesion 2 2
+40 8.742 lesion 2 2
+USB_FRAME 50 (640, 480) 8.75
+60 8.638 lesion 3 3
+80 9.029 lesion 3 3
+88 8.773 lesion 4 4
+100 8.972 lesion 4 4
+USB_FRAME 100 (640, 480) 9.1
+116 8.85 lesion 5 5
+120 8.943 lesion 5 5
+140 9.077 lesion 5 5
+144 8.986 healthy 6 5
+155 9.094 healthy 7 5
+USB_FRAME 150 (640, 480) 9.32
+160 9.122 healthy 7 5
+167 9.151 healthy 8 5
+179 9.203 healthy 9 5
+180 9.209 healthy 9 5
+191 9.248 healthy 10 5
+200 9.281 healthy 10 5
+203 9.289 healthy 11 5
+USB_FRAME 200 (640, 480) 9.92
+215 9.25 wilt 12 6
+220 9.299 wilt 12 6
+240 9.353 wilt 12 6
+244 9.236 wilt 13 7
+USB_FRAME 250 (640, 480) 8.84
+260 9.307 wilt 13 7
+272 9.217 wilt 14 8
+280 9.264 wilt 14 8
+300 9.207 lesion 15 9
+USB_FRAME 300 (640, 480) 8.92
+320 9.275 lesion 15 9
+328 9.197 lesion 16 10
+340 9.245 lesion 16 10
+356 9.19 lesion 17 11
+360 9.219 lesion 17 11
+USB_FRAME 350 (640, 480) 8.84
+380 9.257 lesion 17 11
+384 9.184 lesion 18 12
+400 9.232 lesion 18 12
+412 9.179 lesion 19 13
+USB_FRAME 400 (640, 480) 7.9
+420 9.211 lesion 19 13
+440 9.174 lesion 20 14
+460 9.222 lesion 20 14
+USB_FRAME 450 (640, 480) 8.92
+468 9.169 lesion 21 15
+480 9.203 lesion 21 15
+496 9.164 lesion 22 16
+Disconnected WriteFile failed (PermissionError(13, '设备不识别此命令。', None, 22))

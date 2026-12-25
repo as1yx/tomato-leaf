@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "tn": 56,
+    "fp": 16,
+    "fn": 1,
+    "tp": 71,
+    "n": 144,
+    "macro_f1": 0.8806494076349276,
+    "recall_unhealthy": 0.9861111111111112,
+    "accuracy": 0.8819444444444444,
+    "specificity": 0.7777777777777778,
+    "threshold": 0.3
+  },
+  "quantized": {
+    "tn": 70,
+    "fp": 2,
+    "fn": 0,
+    "tp": 72,
+    "n": 144,
+    "macro_f1": 0.9861084314103801,
+    "recall_unhealthy": 1.0,
+    "accuracy": 0.9861111111111112,
+    "specificity": 0.9722222222222222,
+    "threshold": 0.3
+  },
+  "same_threshold_candidate_onnx": {
+    "tn": 320,
+    "fp": 10,
+    "fn": 0,
+    "tp": 3309,
+    "n": 3639,
+    "macro_f1": 0.9915533169305046,
+    "recall_unhealthy": 1.0,
+    "accuracy": 0.9972519923055785,
+    "specificity": 0.9696969696969697,
+    "threshold": 0.3
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "invalid_context_only_wilt_calls_on_wilt": 47,
+  "invalid_context_only_lesion_calls_on_gray": 6,
+  "viral_not_labeled_for_wilting": 149,
+  "viral_pass": 114,
+  "viral_calls_wilt": 96,
+  "healthy_n": 330,
+  "healthy_false_alarms": 4,
+  "cascade_correct_167": 158,
+  "smoke": [
+    {
+      "image": "data/wilt/crops/4aac247df6c7fd9d71203e914681342c338737d9f66b1c4a4964b05262802e93.png",
+      "p_unhealthy": 0.6080885645560075,
+      "health": "unhealthy",
+      "symptom": "wilt",
+      "p_lesion": 0.015462892235001875
+    },
+    {
+      "image": "data/wilt/crops/4367713077973f565c92ba087109693a4409bcb5a020345ec16b9e46383bcd62.png",
+      "p_unhealthy": 0.8159453032670606,
+      "health": "unhealthy",
+      "symptom": "lesion",
+      "p_lesion": 0.7653022798037608
+    },
+    {
+      "image": "data/tomato/images/fefc8d42d5ad9d2d0014.jpg",
+      "p_unhealthy": 0.04065708035763852,
+      "health": "healthy",
+      "symptom": "skipped"
+    }
+  ]
+}

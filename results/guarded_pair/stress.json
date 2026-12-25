@@ -1,0 +1,424 @@
+{
+  "idle": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {}
+  },
+  "flicker": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {}
+  },
+  "preview": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "display": 7200
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {}
+  },
+  "healthy": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 3600,
+      "load1": 1,
+      "score1": 3600,
+      "fresh": 3600,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 327,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {
+      "healthy": 3600
+    }
+  },
+  "wilt": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 328,
+      "load1": 328,
+      "score1": 328,
+      "unload1": 328,
+      "load2": 328,
+      "score2": 328,
+      "unload2": 328,
+      "fresh": 328,
+      "free_inputs": 1
+    },
+    "samples": 326,
+    "virtual_ms": 3619560,
+    "wraps": 56,
+    "outputs": {
+      "wilt": 328
+    }
+  },
+  "lesion": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 328,
+      "load1": 328,
+      "score1": 328,
+      "unload1": 328,
+      "load2": 328,
+      "score2": 328,
+      "unload2": 328,
+      "fresh": 328,
+      "free_inputs": 1
+    },
+    "samples": 326,
+    "virtual_ms": 3619560,
+    "wraps": 56,
+    "outputs": {
+      "lesion": 328
+    }
+  },
+  "changing": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 1200,
+      "load1": 1200,
+      "score1": 1200,
+      "unload1": 1200,
+      "load2": 1200,
+      "score2": 1200,
+      "unload2": 1200,
+      "fresh": 1200,
+      "free_inputs": 1
+    },
+    "samples": 299,
+    "virtual_ms": 3617940,
+    "wraps": 56,
+    "outputs": {
+      "wilt": 1200
+    }
+  },
+  "switch": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 1080,
+      "load1": 720,
+      "score1": 1080,
+      "fresh": 1080,
+      "unload1": 720,
+      "free_inputs": 720,
+      "load2": 360,
+      "score2": 360,
+      "unload2": 360
+    },
+    "samples": 270,
+    "virtual_ms": 3605400,
+    "wraps": 56,
+    "outputs": {
+      "healthy": 720,
+      "wilt": 360
+    }
+  },
+  "no_log": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 7,
+      "load1": 7,
+      "score1": 7,
+      "unload1": 7,
+      "load2": 7,
+      "score2": 7,
+      "unload2": 7,
+      "fresh": 7,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "lesion": 7
+    }
+  },
+  "sd": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 7,
+      "load1": 7,
+      "score1": 7,
+      "unload1": 7,
+      "load2": 7,
+      "score2": 7,
+      "unload2": 7,
+      "fresh": 7,
+      "warning": 90,
+      "free_inputs": 1
+    },
+    "samples": 1,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "lesion": 7
+    }
+  },
+  "slow_sd": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 8,
+      "load1": 8,
+      "score1": 8,
+      "unload1": 8,
+      "load2": 8,
+      "score2": 8,
+      "unload2": 8,
+      "fresh": 8,
+      "warning": 90,
+      "free_inputs": 1
+    },
+    "samples": 1,
+    "virtual_ms": 79335,
+    "wraps": 2,
+    "outputs": {
+      "lesion": 8
+    }
+  },
+  "bad1": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 1,
+      "load1": 1,
+      "score1": 1,
+      "unload1": 1,
+      "free_inputs": 1,
+      "fresh": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unavailable": 1
+    }
+  },
+  "bad2": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 60,
+      "load1": 2,
+      "score1": 60,
+      "unload1": 2,
+      "load2": 1,
+      "score2": 1,
+      "unload2": 1,
+      "fresh": 60,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unhealthy": 60
+    }
+  },
+  "score1": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 1,
+      "load1": 1,
+      "score1": 1,
+      "unload1": 1,
+      "free_inputs": 1,
+      "fresh": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unavailable": 1
+    }
+  },
+  "score2": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 60,
+      "load1": 2,
+      "score1": 60,
+      "unload1": 2,
+      "load2": 1,
+      "score2": 1,
+      "unload2": 1,
+      "fresh": 60,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unhealthy": 60
+    }
+  },
+  "load1": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 1,
+      "load1": 1,
+      "unload1": 1,
+      "free_inputs": 1,
+      "fresh": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unavailable": 1
+    }
+  },
+  "load2": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 60,
+      "load1": 2,
+      "score1": 60,
+      "unload1": 2,
+      "load2": 1,
+      "unload2": 1,
+      "fresh": 60,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unhealthy": 60
+    }
+  },
+  "slow_load1": {
+    "status": "SlowFrame",
+    "frames": 2,
+    "calls": {
+      "measure": 2,
+      "display": 1,
+      "prepare": 1,
+      "load1": 1,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 3656,
+    "wraps": 1,
+    "outputs": {}
+  },
+  "slow_load2": {
+    "status": "SlowFrame",
+    "frames": 2,
+    "calls": {
+      "measure": 2,
+      "display": 1,
+      "prepare": 1,
+      "load1": 1,
+      "score1": 1,
+      "unload1": 1,
+      "load2": 1,
+      "unload2": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 3841,
+    "wraps": 1,
+    "outputs": {}
+  },
+  "stall": {
+    "status": "SlowFrame",
+    "frames": 21,
+    "calls": {
+      "measure": 21,
+      "display": 20
+    },
+    "samples": 0,
+    "virtual_ms": 29411,
+    "wraps": 1,
+    "outputs": {}
+  },
+  "timeout": {
+    "status": "RuntimeError",
+    "frames": 3,
+    "calls": {},
+    "samples": 0,
+    "virtual_ms": 2006,
+    "wraps": 1,
+    "outputs": {}
+  },
+  "interrupt": {
+    "status": "KeyboardInterrupt",
+    "frames": 5,
+    "calls": {
+      "measure": 4,
+      "display": 4,
+      "prepare": 2,
+      "load1": 1,
+      "score1": 2,
+      "fresh": 2,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 2002,
+    "wraps": 1,
+    "outputs": {
+      "healthy": 2
+    }
+  }
+}

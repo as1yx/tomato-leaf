@@ -1,0 +1,473 @@
+{
+  "idle": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {}
+  },
+  "flicker": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {}
+  },
+  "preview": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "display": 7200
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {}
+  },
+  "healthy": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 3600,
+      "load1": 1,
+      "score1": 3600,
+      "fresh": 3600,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {
+      "healthy": 3600
+    }
+  },
+  "wilt": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 328,
+      "load1": 328,
+      "score1": 328,
+      "unload1": 328,
+      "load2": 328,
+      "score2": 328,
+      "unload2": 328,
+      "fresh": 328,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {
+      "wilt": 328
+    }
+  },
+  "lesion": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 328,
+      "load1": 328,
+      "score1": 328,
+      "unload1": 328,
+      "load2": 328,
+      "score2": 328,
+      "unload2": 328,
+      "fresh": 328,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {
+      "lesion": 328
+    }
+  },
+  "changing": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 1200,
+      "load1": 1200,
+      "score1": 1200,
+      "unload1": 1200,
+      "load2": 1200,
+      "score2": 1200,
+      "unload2": 1200,
+      "fresh": 1200,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {
+      "wilt": 1200
+    }
+  },
+  "switch": {
+    "status": "done",
+    "frames": 7200,
+    "calls": {
+      "measure": 7200,
+      "display": 7200,
+      "prepare": 1080,
+      "load1": 720,
+      "score1": 1080,
+      "fresh": 1080,
+      "unload1": 720,
+      "free_inputs": 720,
+      "load2": 360,
+      "score2": 360,
+      "unload2": 360
+    },
+    "samples": 0,
+    "virtual_ms": 3600000,
+    "wraps": 55,
+    "outputs": {
+      "healthy": 720,
+      "wilt": 360
+    }
+  },
+  "boundary_20": {
+    "status": "done",
+    "frames": 20,
+    "calls": {
+      "measure": 20,
+      "display": 20,
+      "prepare": 10,
+      "load1": 1,
+      "score1": 10,
+      "fresh": 10,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 10000,
+    "wraps": 1,
+    "outputs": {
+      "healthy": 10
+    }
+  },
+  "boundary_21": {
+    "status": "done",
+    "frames": 21,
+    "calls": {
+      "measure": 21,
+      "display": 21,
+      "prepare": 10,
+      "load1": 1,
+      "score1": 10,
+      "fresh": 10,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 10500,
+    "wraps": 1,
+    "outputs": {
+      "healthy": 10
+    }
+  },
+  "boundary_22": {
+    "status": "done",
+    "frames": 22,
+    "calls": {
+      "measure": 22,
+      "display": 22,
+      "prepare": 11,
+      "load1": 1,
+      "score1": 11,
+      "fresh": 11,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 11000,
+    "wraps": 1,
+    "outputs": {
+      "healthy": 11
+    }
+  },
+  "boundary_40": {
+    "status": "done",
+    "frames": 40,
+    "calls": {
+      "measure": 40,
+      "display": 40,
+      "prepare": 20,
+      "load1": 1,
+      "score1": 20,
+      "fresh": 20,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 20000,
+    "wraps": 1,
+    "outputs": {
+      "healthy": 20
+    }
+  },
+  "boundary_41": {
+    "status": "done",
+    "frames": 41,
+    "calls": {
+      "measure": 41,
+      "display": 41,
+      "prepare": 20,
+      "load1": 1,
+      "score1": 20,
+      "fresh": 20,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 20500,
+    "wraps": 1,
+    "outputs": {
+      "healthy": 20
+    }
+  },
+  "boundary_42": {
+    "status": "done",
+    "frames": 42,
+    "calls": {
+      "measure": 42,
+      "display": 42,
+      "prepare": 21,
+      "load1": 1,
+      "score1": 21,
+      "fresh": 21,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 21000,
+    "wraps": 1,
+    "outputs": {
+      "healthy": 21
+    }
+  },
+  "bad1": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 1,
+      "load1": 1,
+      "score1": 1,
+      "unload1": 1,
+      "free_inputs": 1,
+      "fresh": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unavailable": 1
+    }
+  },
+  "bad2": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 60,
+      "load1": 2,
+      "score1": 60,
+      "unload1": 2,
+      "load2": 1,
+      "score2": 1,
+      "unload2": 1,
+      "fresh": 60,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unhealthy": 60
+    }
+  },
+  "score1": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 1,
+      "load1": 1,
+      "score1": 1,
+      "unload1": 1,
+      "free_inputs": 1,
+      "fresh": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unavailable": 1
+    }
+  },
+  "score2": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 60,
+      "load1": 2,
+      "score1": 60,
+      "unload1": 2,
+      "load2": 1,
+      "score2": 1,
+      "unload2": 1,
+      "fresh": 60,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unhealthy": 60
+    }
+  },
+  "load1": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 1,
+      "load1": 1,
+      "unload1": 1,
+      "free_inputs": 1,
+      "fresh": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unavailable": 1
+    }
+  },
+  "load2": {
+    "status": "done",
+    "frames": 120,
+    "calls": {
+      "measure": 120,
+      "display": 120,
+      "prepare": 60,
+      "load1": 2,
+      "score1": 60,
+      "unload1": 2,
+      "load2": 1,
+      "unload2": 1,
+      "fresh": 60,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 60000,
+    "wraps": 1,
+    "outputs": {
+      "unhealthy": 60
+    }
+  },
+  "slow_load1": {
+    "status": "SlowFrame",
+    "frames": 2,
+    "calls": {
+      "measure": 2,
+      "display": 1,
+      "prepare": 1,
+      "load1": 1,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 3656,
+    "wraps": 1,
+    "outputs": {}
+  },
+  "slow_load2": {
+    "status": "SlowFrame",
+    "frames": 2,
+    "calls": {
+      "measure": 2,
+      "display": 1,
+      "prepare": 1,
+      "load1": 1,
+      "score1": 1,
+      "unload1": 1,
+      "load2": 1,
+      "unload2": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 3841,
+    "wraps": 1,
+    "outputs": {}
+  },
+  "stall": {
+    "status": "SlowFrame",
+    "frames": 21,
+    "calls": {
+      "measure": 21,
+      "display": 20
+    },
+    "samples": 0,
+    "virtual_ms": 29411,
+    "wraps": 1,
+    "outputs": {}
+  },
+  "timeout": {
+    "status": "RuntimeError",
+    "frames": 3,
+    "calls": {},
+    "samples": 0,
+    "virtual_ms": 2006,
+    "wraps": 1,
+    "outputs": {}
+  },
+  "interrupt": {
+    "status": "KeyboardInterrupt",
+    "frames": 5,
+    "calls": {
+      "measure": 4,
+      "display": 4,
+      "prepare": 2,
+      "load1": 1,
+      "score1": 2,
+      "fresh": 2,
+      "unload1": 1,
+      "free_inputs": 1
+    },
+    "samples": 0,
+    "virtual_ms": 2002,
+    "wraps": 1,
+    "outputs": {
+      "healthy": 2
+    }
+  }
+}

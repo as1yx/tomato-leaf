@@ -1,0 +1,18 @@
+{
+  "t3627cfcbc5fb_health.kmodel": {
+    "size": 1775912,
+    "sha256": "473c7483c5462511a63af4ffd953c61098a6cc0c0ea2f27ab38b81e05a522300"
+  },
+  "t3627cfcbc5fb_wilt.kmodel": {
+    "size": 1690440,
+    "sha256": "21f29e2461922d38520913a3164d75044da360def4ef0f492cf76cbb1db99a7d"
+  },
+  "t3627cfcbc5fb.py": {
+    "size": 16422,
+    "sha256": "b1238daaa89560842be72341f54c8de38b78969522382be412672f79afca4fe9"
+  },
+  "t3627cfcbc5fb_manual.py": {
+    "size": 120,
+    "sha256": "c72b17c394b040c18529eec10b698710e3553d98a7f1a7bea60ad2a17c18e670"
+  }
+}

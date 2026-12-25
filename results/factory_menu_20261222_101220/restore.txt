@@ -1,0 +1,7 @@
+MAIN 6f07c109557509a7db788de4ec49bebda9600a5f25784fc6831965bc62b1e9db 202211
+BACKUP 13836d610b8fefeb2f16cf9f0c62604bc2ea34228022887f492c82fe008b0f18
+SD ['CanMV Sample', 'examples', 'libs', 'main.py', 'micropython', 'res', 'revision.txt', 'backup_app_20261222']
+NOBOOT True
+ARCHIVE ['main.py.bak', 't3627cfcbc5fb_wilt.kmodel', 't3627cfcbc5fb.py', 't3627cfcbc5fb_health.kmodel', 't3627cfcbc5fb_manual.py']
+ARCHIVE_OK
+TOMATO_COMMAND_DONE

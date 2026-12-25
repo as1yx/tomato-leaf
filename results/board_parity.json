@@ -1,0 +1,62 @@
+[
+  {
+    "labels_match": true,
+    "input": "check_0_0.bin",
+    "score_delta": 0.03855565,
+    "onnx": {
+      "score_unhealthy": 0.07229995,
+      "status": "ok",
+      "label": 0
+    },
+    "kpu": {
+      "status": "ok",
+      "label": 0,
+      "score_unhealthy": 0.1108556
+    }
+  },
+  {
+    "labels_match": true,
+    "input": "check_0_1.bin",
+    "score_delta": 0.01557468,
+    "onnx": {
+      "score_unhealthy": 0.0997369,
+      "status": "ok",
+      "label": 0
+    },
+    "kpu": {
+      "status": "ok",
+      "label": 0,
+      "score_unhealthy": 0.1153116
+    }
+  },
+  {
+    "labels_match": true,
+    "input": "check_1_0.bin",
+    "score_delta": 0.01073408,
+    "onnx": {
+      "score_unhealthy": 0.9962026,
+      "status": "ok",
+      "label": 1
+    },
+    "kpu": {
+      "status": "ok",
+      "label": 1,
+      "score_unhealthy": 0.9854685
+    }
+  },
+  {
+    "labels_match": true,
+    "input": "check_1_1.bin",
+    "score_delta": 0.009295821,
+    "onnx": {
+      "score_unhealthy": 0.9923485,
+      "status": "ok",
+      "label": 1
+    },
+    "kpu": {
+      "status": "ok",
+      "label": 1,
+      "score_unhealthy": 0.9830526
+    }
+  }
+]

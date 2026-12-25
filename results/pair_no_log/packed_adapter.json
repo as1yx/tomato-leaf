@@ -1,0 +1,12 @@
+{
+  "displayed": 110,
+  "preprocessed": 18,
+  "stage2": 4,
+  "pools_released": 3,
+  "cleanup": [
+    "sensor",
+    "display",
+    "media"
+  ],
+  "writes": 0
+}

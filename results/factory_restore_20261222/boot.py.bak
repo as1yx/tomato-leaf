@@ -1,0 +1,79 @@
+def _tomato_key():
+    from machine import FPIOA, Pin
+    import time
+    mux = FPIOA()
+    mux.set_function(34, mux.GPIO0 + 34)
+    key = Pin(34, Pin.IN, pull=Pin.PULL_UP, drive=7)
+    if key.value() != 0:
+        return False
+    time.sleep_ms(120)
+    return key.value() == 0
+
+def _tomato_launch():
+    import os, sys, gc, time
+    root = '/sdcard/tomato'
+    staging = '/sdcard/tm4cff_'
+    sizes = {'app.py': 6605, 'classifier.py': 2254, 'decision.py': 1498, 'logger.py': 3319, 'meter.py': 2339, 'self_test.py': 1774, 'settings.py': 505, 'static_check.py': 1175, 'tomato.kmodel': 2668376, 'model.json': 8628, 'static_expected.json': 1037, 'check_0_0.bin': 150528, 'check_0_1.bin': 150528, 'check_1_0.bin': 150528, 'check_1_1.bin': 150528, 'tomato_manual.py': 76}
+    def exists(path):
+        try:
+            os.stat(path)
+            return True
+        except OSError:
+            return False
+    def factory_check():
+        path = '/sdcard/main.py'
+        if os.stat(path)[6] != 202211:
+            raise ValueError('factory size changed')
+        try:
+            import hashlib, ubinascii
+            h = hashlib.sha256()
+        except (ImportError, AttributeError):
+            print('FACTORY_SIZE_ONLY', os.stat(path)[6])
+            return
+        with open(path,'rb') as f:
+            while True:
+                block = f.read(4096)
+                if not block:
+                    break
+                h.update(block)
+        digest = ubinascii.hexlify(h.digest())
+        print('FACTORY_SHA256',digest)
+        if digest != b'6f07c109557509a7db788de4ec49bebda9600a5f25784fc6831965bc62b1e9db':
+            raise ValueError('factory hash changed')
+    time.sleep_ms(2400)
+    factory_check()
+    if not exists(root):
+        os.mkdir(root)
+    for name in sizes:
+        src = staging + name
+        dst = root + '/' + name
+        if exists(src):
+            if exists(dst) or os.stat(src)[6] != sizes[name]:
+                raise ValueError('file conflict '+name)
+            os.rename(src,dst)
+        if os.stat(dst)[6] != sizes[name]:
+            raise ValueError('incomplete '+name)
+    print('TOMATO_FILES_OK',len(sizes))
+    sys.path.insert(0,root)
+    import self_test
+    self_test.run()
+    gc.collect()
+    import static_check
+    rows = static_check.run()
+    if len(rows)!=4 or any(not row['labels_match'] or row['score_delta']>0.10 for row in rows):
+        raise ValueError('KPU parity failed')
+    del rows
+    gc.collect()
+    import nncase_runtime as nn
+    nn.shrink_memory_pool()
+    print('TOMATO_KPU_OK')
+    factory_check()
+    from app import run
+    run()
+
+try:
+    if _tomato_key():
+        _tomato_launch()
+except Exception as _tomato_error:
+    import sys
+    sys.print_exception(_tomato_error)

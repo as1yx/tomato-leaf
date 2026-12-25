@@ -1,0 +1,8 @@
+STAGED 202211 6f07c109557509a7db788de4ec49bebda9600a5f25784fc6831965bc62b1e9db
+MAIN_RESTORED 6f07c109557509a7db788de4ec49bebda9600a5f25784fc6831965bc62b1e9db
+ARCHIVED tp490c25d08d_health.kmodel
+ARCHIVED tomato
+SD ['CanMV Sample', 'examples', 'libs', 'main.py', 'micropython', 'res', 'revision.txt', 'backup_app_20261222']
+HOLD ['boot.py.bak', 'main.py.bak', 'tp490c25d08d_health.kmodel', 'tomato']
+SAVED 5ed59d4300216e11babbf4921969e947b6fde066d713f21e2dde75b921a34e50 4164be762efe8149991821da43df795ee13a0a59fc8cbbe388024dba0ff4d423
+TOMATO_COMMAND_DONE

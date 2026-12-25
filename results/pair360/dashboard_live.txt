@@ -1,0 +1,30 @@
+Waiting for RESET
+D:\K230D-codex\results\pair360\fps_fast_20261223_103817.csv
+find sensor gc2093_csi2, type 10, output 1280x960@90
+DETECTED 2 1280 960 60
+vb common pool count 4
+sensor(0), mode 0, buffer_num 4, buffer_size 0
+1  waiting 0 0
+USB_FRAME 1 (640, 480) 0
+3 3.431 lesion 1 1
+20 8.644 lesion 1 1
+31 8.134 lesion 2 2
+40 8.659 lesion 2 2
+USB_FRAME 50 (640, 480) 8.71
+59 8.558 lesion 3 3
+60 8.688 lesion 3 3
+80 8.978 lesion 3 3
+87 8.72 lesion 4 4
+100 8.938 lesion 4 4
+USB_FRAME 100 (640, 480) 8.92
+115 8.807 lesion 5 5
+120 8.909 lesion 5 5
+140 9.049 lesion 5 5
+143 8.861 lesion 6 6
+USB_FRAME 150 (640, 480) 8.76
+160 9.011 lesion 6 6
+171 8.896 lesion 7 7
+180 8.984 lesion 7 7
+199 8.92 lesion 8 8
+200 8.96 lesion 8 8
+Disconnected Incomplete USB frame

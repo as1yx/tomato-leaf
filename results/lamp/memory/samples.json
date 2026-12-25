@@ -1,0 +1,374 @@
+[
+  {
+    "model": "baseline",
+    "kind": "ort",
+    "sha256": "0336213e5cee6236670a4467ee8f9756b4c886533a2a9da58007dcfaa5e4fb7e",
+    "before": {
+      "ws": 55615488,
+      "peak_ws": 55615488,
+      "private": 35098624,
+      "peak_commit": 35098624
+    },
+    "loaded": {
+      "ws": 72040448,
+      "peak_ws": 87265280,
+      "private": 47980544,
+      "peak_commit": 63369216
+    },
+    "after": {
+      "ws": 84430848,
+      "peak_ws": 87265280,
+      "private": 64327680,
+      "peak_commit": 64327680
+    },
+    "peak_increase": 31649792,
+    "private_increase": 29229056,
+    "logits": [
+      [
+        1.2783854007720947,
+        -1.2734997272491455
+      ]
+    ]
+  },
+  {
+    "model": "quantized",
+    "kind": "ort",
+    "sha256": "03c28ecd3e5d5d47e45c265ff85928c17433761b88ae963524c496233830a17f",
+    "before": {
+      "ws": 55476224,
+      "peak_ws": 55476224,
+      "private": 35000320,
+      "peak_commit": 35000320
+    },
+    "loaded": {
+      "ws": 68710400,
+      "peak_ws": 77975552,
+      "private": 44421120,
+      "peak_commit": 54763520
+    },
+    "after": {
+      "ws": 81027072,
+      "peak_ws": 81027072,
+      "private": 60723200,
+      "peak_commit": 60723200
+    },
+    "peak_increase": 25550848,
+    "private_increase": 25722880,
+    "logits": [
+      [
+        1.5742281675338745,
+        -1.6108676195144653
+      ]
+    ]
+  },
+  {
+    "model": "quantized",
+    "kind": "ort",
+    "sha256": "03c28ecd3e5d5d47e45c265ff85928c17433761b88ae963524c496233830a17f",
+    "before": {
+      "ws": 55767040,
+      "peak_ws": 55767040,
+      "private": 35237888,
+      "peak_commit": 35237888
+    },
+    "loaded": {
+      "ws": 68857856,
+      "peak_ws": 78336000,
+      "private": 45359104,
+      "peak_commit": 55070720
+    },
+    "after": {
+      "ws": 81281024,
+      "peak_ws": 81281024,
+      "private": 61648896,
+      "peak_commit": 61648896
+    },
+    "peak_increase": 25513984,
+    "private_increase": 26411008,
+    "logits": [
+      [
+        1.5742281675338745,
+        -1.6108676195144653
+      ]
+    ]
+  },
+  {
+    "model": "baseline",
+    "kind": "ort",
+    "sha256": "0336213e5cee6236670a4467ee8f9756b4c886533a2a9da58007dcfaa5e4fb7e",
+    "before": {
+      "ws": 55451648,
+      "peak_ws": 55451648,
+      "private": 34721792,
+      "peak_commit": 34721792
+    },
+    "loaded": {
+      "ws": 71815168,
+      "peak_ws": 87527424,
+      "private": 47357952,
+      "peak_commit": 63348736
+    },
+    "after": {
+      "ws": 84234240,
+      "peak_ws": 87527424,
+      "private": 63574016,
+      "peak_commit": 63574016
+    },
+    "peak_increase": 32075776,
+    "private_increase": 28852224,
+    "logits": [
+      [
+        1.2783854007720947,
+        -1.2734997272491455
+      ]
+    ]
+  },
+  {
+    "model": "baseline",
+    "kind": "ort",
+    "sha256": "0336213e5cee6236670a4467ee8f9756b4c886533a2a9da58007dcfaa5e4fb7e",
+    "before": {
+      "ws": 55373824,
+      "peak_ws": 55373824,
+      "private": 34750464,
+      "peak_commit": 34750464
+    },
+    "loaded": {
+      "ws": 72007680,
+      "peak_ws": 87760896,
+      "private": 48070656,
+      "peak_commit": 63778816
+    },
+    "after": {
+      "ws": 84398080,
+      "peak_ws": 87760896,
+      "private": 64532480,
+      "peak_commit": 64532480
+    },
+    "peak_increase": 32387072,
+    "private_increase": 29782016,
+    "logits": [
+      [
+        1.2783854007720947,
+        -1.2734997272491455
+      ]
+    ]
+  },
+  {
+    "model": "quantized",
+    "kind": "ort",
+    "sha256": "03c28ecd3e5d5d47e45c265ff85928c17433761b88ae963524c496233830a17f",
+    "before": {
+      "ws": 55484416,
+      "peak_ws": 55484416,
+      "private": 34971648,
+      "peak_commit": 34971648
+    },
+    "loaded": {
+      "ws": 68730880,
+      "peak_ws": 78045184,
+      "private": 44339200,
+      "peak_commit": 54792192
+    },
+    "after": {
+      "ws": 81125376,
+      "peak_ws": 81125376,
+      "private": 60641280,
+      "peak_commit": 60641280
+    },
+    "peak_increase": 25640960,
+    "private_increase": 25669632,
+    "logits": [
+      [
+        1.5742281675338745,
+        -1.6108676195144653
+      ]
+    ]
+  },
+  {
+    "model": "baseline",
+    "kind": "sim",
+    "sha256": "4cff63265cbd63da48ece5501b22baf2ce5aec99b0bd016e7a7840a37bbb0906",
+    "before": {
+      "ws": 68136960,
+      "peak_ws": 68136960,
+      "private": 32952320,
+      "peak_commit": 32952320
+    },
+    "loaded": {
+      "ws": 71163904,
+      "peak_ws": 73834496,
+      "private": 35696640,
+      "peak_commit": 38367232
+    },
+    "after": {
+      "ws": 74104832,
+      "peak_ws": 76976128,
+      "private": 37154816,
+      "peak_commit": 41439232
+    },
+    "peak_increase": 8839168,
+    "private_increase": 4202496,
+    "logits": [
+      [
+        1.05078125,
+        -1.03125
+      ]
+    ]
+  },
+  {
+    "model": "quantized",
+    "kind": "sim",
+    "sha256": "473c7483c5462511a63af4ffd953c61098a6cc0c0ea2f27ab38b81e05a522300",
+    "before": {
+      "ws": 67870720,
+      "peak_ws": 67870720,
+      "private": 32686080,
+      "peak_commit": 32686080
+    },
+    "loaded": {
+      "ws": 70045696,
+      "peak_ws": 71823360,
+      "private": 34570240,
+      "peak_commit": 36347904
+    },
+    "after": {
+      "ws": 72966144,
+      "peak_ws": 74944512,
+      "private": 35975168,
+      "peak_commit": 40267776
+    },
+    "peak_increase": 7073792,
+    "private_increase": 3289088,
+    "logits": [
+      [
+        1.349609375,
+        -1.3916015625
+      ]
+    ]
+  },
+  {
+    "model": "quantized",
+    "kind": "sim",
+    "sha256": "473c7483c5462511a63af4ffd953c61098a6cc0c0ea2f27ab38b81e05a522300",
+    "before": {
+      "ws": 67985408,
+      "peak_ws": 67985408,
+      "private": 32747520,
+      "peak_commit": 32747520
+    },
+    "loaded": {
+      "ws": 70115328,
+      "peak_ws": 71892992,
+      "private": 34562048,
+      "peak_commit": 36339712
+    },
+    "after": {
+      "ws": 72765440,
+      "peak_ws": 74743808,
+      "private": 35983360,
+      "peak_commit": 40275968
+    },
+    "peak_increase": 6758400,
+    "private_increase": 3235840,
+    "logits": [
+      [
+        1.349609375,
+        -1.3916015625
+      ]
+    ]
+  },
+  {
+    "model": "baseline",
+    "kind": "sim",
+    "sha256": "4cff63265cbd63da48ece5501b22baf2ce5aec99b0bd016e7a7840a37bbb0906",
+    "before": {
+      "ws": 68083712,
+      "peak_ws": 68083712,
+      "private": 32825344,
+      "peak_commit": 32825344
+    },
+    "loaded": {
+      "ws": 71114752,
+      "peak_ws": 73785344,
+      "private": 35536896,
+      "peak_commit": 38207488
+    },
+    "after": {
+      "ws": 73756672,
+      "peak_ws": 76627968,
+      "private": 36970496,
+      "peak_commit": 41263104
+    },
+    "peak_increase": 8544256,
+    "private_increase": 4145152,
+    "logits": [
+      [
+        1.05078125,
+        -1.03125
+      ]
+    ]
+  },
+  {
+    "model": "baseline",
+    "kind": "sim",
+    "sha256": "4cff63265cbd63da48ece5501b22baf2ce5aec99b0bd016e7a7840a37bbb0906",
+    "before": {
+      "ws": 67809280,
+      "peak_ws": 67809280,
+      "private": 32595968,
+      "peak_commit": 32595968
+    },
+    "loaded": {
+      "ws": 70832128,
+      "peak_ws": 73502720,
+      "private": 35303424,
+      "peak_commit": 37978112
+    },
+    "after": {
+      "ws": 73510912,
+      "peak_ws": 76382208,
+      "private": 36757504,
+      "peak_commit": 41050112
+    },
+    "peak_increase": 8572928,
+    "private_increase": 4161536,
+    "logits": [
+      [
+        1.05078125,
+        -1.03125
+      ]
+    ]
+  },
+  {
+    "model": "quantized",
+    "kind": "sim",
+    "sha256": "473c7483c5462511a63af4ffd953c61098a6cc0c0ea2f27ab38b81e05a522300",
+    "before": {
+      "ws": 67928064,
+      "peak_ws": 67928064,
+      "private": 32571392,
+      "peak_commit": 32571392
+    },
+    "loaded": {
+      "ws": 70062080,
+      "peak_ws": 71839744,
+      "private": 34385920,
+      "peak_commit": 36163584
+    },
+    "after": {
+      "ws": 72679424,
+      "peak_ws": 74657792,
+      "private": 35848192,
+      "peak_commit": 40144896
+    },
+    "peak_increase": 6729728,
+    "private_increase": 3276800,
+    "logits": [
+      [
+        1.349609375,
+        -1.3916015625
+      ]
+    ]
+  }
+]

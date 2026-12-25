@@ -1,0 +1,104 @@
+{
+  "Healthy": {
+    "n": 100,
+    "onnx_correct": 99,
+    "uint8_correct": 99,
+    "routed": 1,
+    "output_flips": 2,
+    "healthy": 99,
+    "wilt": 0,
+    "lesion": 1
+  },
+  "Wilt": {
+    "n": 61,
+    "onnx_correct": 53,
+    "uint8_correct": 54,
+    "routed": 57,
+    "output_flips": 3,
+    "healthy": 4,
+    "wilt": 54,
+    "lesion": 3
+  },
+  "GrayMold": {
+    "n": 6,
+    "onnx_correct": 5,
+    "uint8_correct": 5,
+    "routed": 6,
+    "output_flips": 0,
+    "healthy": 0,
+    "wilt": 1,
+    "lesion": 5
+  },
+  "PlantVillage": {
+    "n": 100,
+    "onnx_correct": 100,
+    "uint8_correct": 100,
+    "routed": 100,
+    "output_flips": 0,
+    "healthy": 0,
+    "wilt": 0,
+    "lesion": 100
+  },
+  "total": {
+    "n": 267,
+    "onnx_correct": 257,
+    "uint8_correct": 258,
+    "routed": 164,
+    "output_flips": 5,
+    "healthy": 103,
+    "wilt": 55,
+    "lesion": 109
+  },
+  "abnormal": {
+    "n": 167,
+    "onnx_correct": 158,
+    "uint8_correct": 159,
+    "routed": 163,
+    "output_flips": 3,
+    "healthy": 4,
+    "wilt": 55,
+    "lesion": 108
+  },
+  "stage1": {
+    "n": 267,
+    "onnx_correct": 260,
+    "uint8_correct": 262,
+    "flips": 4,
+    "mae": 0.019275505272884057,
+    "max_delta": 0.14675180611399744
+  },
+  "stage2_standalone": {
+    "n": 167,
+    "onnx_correct": 164,
+    "uint8_correct": 163,
+    "flips": 1,
+    "mae": 0.009127701946019978,
+    "max_delta": 0.1455994680548805
+  },
+  "stage2_standalone_by_source": {
+    "Wilt": {
+      "n": 61,
+      "onnx_correct": 59,
+      "uint8_correct": 58,
+      "flips": 1,
+      "mae": 0.018849585743090033,
+      "max_delta": 0.1455994680548805
+    },
+    "GrayMold": {
+      "n": 6,
+      "onnx_correct": 5,
+      "uint8_correct": 5,
+      "flips": 0,
+      "mae": 0.02443048276911601,
+      "max_delta": 0.04290836098905504
+    },
+    "PlantVillage": {
+      "n": 100,
+      "onnx_correct": 100,
+      "uint8_correct": 100,
+      "flips": 0,
+      "mae": 0.0022791859804214844,
+      "max_delta": 0.02078381134964713
+    }
+  }
+}

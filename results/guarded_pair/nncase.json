@@ -1,0 +1,51 @@
+{
+  "summary": {
+    "mode": "nncase",
+    "images": 3,
+    "routed": 2,
+    "correct": 3,
+    "agreement": 3,
+    "frames": 30,
+    "writes": 1
+  },
+  "events": [
+    "load1",
+    "score1",
+    "unload1",
+    "load1",
+    "score1",
+    "unload1",
+    "load2",
+    "score2",
+    "unload2",
+    "load1",
+    "score1",
+    "unload1",
+    "load2",
+    "score2",
+    "unload2"
+  ],
+  "predictions": [
+    {
+      "image": "data/tomato/images/4edfc0b23c40c2a5f0a4.jpg",
+      "truth": "healthy",
+      "output": "healthy",
+      "gate": 0.07497296983566908,
+      "lesion": null
+    },
+    {
+      "image": "data/wilt/crops/4aac247df6c7fd9d71203e914681342c338737d9f66b1c4a4964b05262802e93.png",
+      "truth": "wilt",
+      "output": "wilt",
+      "gate": 0.6568233820934336,
+      "lesion": 0.014281933925111153
+    },
+    {
+      "image": "data/wilt/crops/4367713077973f565c92ba087109693a4409bcb5a020345ec16b9e46383bcd62.png",
+      "truth": "lesion",
+      "output": "lesion",
+      "gate": 0.862930226964697,
+      "lesion": 0.8076124247253367
+    }
+  ]
+}

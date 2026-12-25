@@ -1,0 +1,14 @@
+MAIN 13836d610b8fefeb2f16cf9f0c62604bc2ea34228022887f492c82fe008b0f18
+####################################################################################################
+# @file         main.py
+# @author       正点原子团队(ALIENTEK)
+# @version      V1.0
+# @date         2024-09-12
+# @brief        物体分割实验
+# @license      Copyright (c) 2020-2032, 广州市星翼电子科技有限公司
+####################################################################################################
+# @attention
+#
+MATCH person_keypoint_detect.py 195855d46164f9d30c308b5caff2c864f6873ebcb49bfd4131349afbd0c0d239
+MATCH segment_yolov8n.py 13836d610b8fefeb2f16cf9f0c62604bc2ea34228022887f492c82fe008b0f18
+TOMATO_COMMAND_DONE

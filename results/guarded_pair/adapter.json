@@ -1,0 +1,55 @@
+{
+  "displayed": 110,
+  "preprocessed": 18,
+  "stage2": 4,
+  "pools_released": 3,
+  "cleanup": [
+    "sensor",
+    "display",
+    "media"
+  ],
+  "records": [
+    {
+      "session": "run-000001",
+      "elapsed_s": "10",
+      "leaf_id": "",
+      "prediction": "healthy",
+      "p_unhealthy": "0.047426",
+      "p_lesion": "",
+      "threshold1": "0.380000",
+      "threshold2": "0.500000",
+      "leaf_px": "35000",
+      "green_px": "17500",
+      "green_pct": "50",
+      "latency_ms": "0"
+    },
+    {
+      "session": "run-000001",
+      "elapsed_s": "21",
+      "leaf_id": "",
+      "prediction": "wilt",
+      "p_unhealthy": "0.952574",
+      "p_lesion": "0.047426",
+      "threshold1": "0.380000",
+      "threshold2": "0.500000",
+      "leaf_px": "35000",
+      "green_px": "17500",
+      "green_pct": "50",
+      "latency_ms": "0"
+    },
+    {
+      "session": "run-000001",
+      "elapsed_s": "38",
+      "leaf_id": "",
+      "prediction": "lesion",
+      "p_unhealthy": "0.952574",
+      "p_lesion": "0.952574",
+      "threshold1": "0.380000",
+      "threshold2": "0.500000",
+      "leaf_px": "35000",
+      "green_px": "17500",
+      "green_pct": "50",
+      "latency_ms": "0"
+    }
+  ]
+}

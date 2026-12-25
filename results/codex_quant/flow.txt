@@ -1,0 +1,71 @@
+#电脑端|整理数据与划分样本|01  原始照片 → 可追溯的训练清单
+prepare.main|main() → collect()|读取 data/plantvillage 下的 data.zip、color_train.txt、color_test.txt、leaf-map.json。只收番茄彩色图片，保留原始病类与官方划分。健康标 0，九个病类合并为非健康 1。|压缩包条目不唯一或同一划分路径重复 → 报错停止。
+prepare.collect|collect() → leaf_key() + image_signatures()|原始图片写入 data/tomato/images/。按叶片标识、解码像素摘要以及翻转、旋转后的亮度差异指纹，寻找关联照片。
+prepare.split_groups|split_groups() → root() / join()|用并查集合并同叶、像素相同或符合近似条件的照片。组内包含官方测试图时，关联训练图标为 excluded_overlap。其余组按病类分层，约 20% 留作验证。
+prepare.main|main() → csv.DictWriter.writerows()|检查训练、验证、测试均有两类，训练集覆盖 10 个原始标签。写 manifest.csv 及 audit.json。|任一划分缺类 → 停止生成正式清单。
+common.manifest|manifest(path, split)|共 18,160 张。训练 11,574，验证 2,893，测试 3,639，排除重叠 54。训练集负责拟合与 PTQ 校准，验证集负责选阈值，测试集只在方案冻结后评估。
+#电脑端|训练二分类模型并导出 ONNX|02  训练权重和浮点模型从同一组参数导出
+train.schedule|main() → schedule()|种子 230。每轮健康及非健康各 997 张，病类均衡抽样。训练 5 轮，去重后实际参与的训练图片有 4,815 张。
+train.__init__|Classifier.__init__()|载入 MobileNetV2 的预训练权重，冻结主干，新建 2 输出的全连接层。注册 scale 与 bias，把 ImageNet 归一化放入网络。
+train.cached_features|cached_features() → load_rgb() → crop_rgb() → model_input()|做 EXIF 方向校正、中心方形裁剪。训练图加入一次可复现的旋转、翻转及亮度扰动。缩放至 224²，HWC 转 NCHW。转 float32 后交给 Classifier.features()，池化并缓存特征。
+train.main|head.train() → cross_entropy() → backward() → Adam.step()|只训练分类头。批量 16，学习率 0.0003。每一轮 head.eval() 后用 torch.softmax 计算验证集非健康分数。
+train.select_threshold|select_threshold() → confusion()|扫描 0.05 到 0.95，步长 0.01。按宏平均 F1 选择阈值，同分偏向 0.50。第 5 轮最佳，阈值 0.30。|尚有轮次 → 回到 head.train()。最终装回最佳分类头。
+train.forward|torch.save() 与 torch.onnx.export() → forward()|同一个已训练对象分别导出 tomato.pt 和 tomato.onnx。ONNX opset 13，输入 rgb 为 1×3×224×224 的 float32，范围 0–255。输出 logits 顺序为健康、非健康。
+train.verify_onnx|verify_onnx() → session_for() → session.run()|每类取 8 张验证图，比对 PyTorch 与 ONNX 的 logits、有限性和标签。记录 ONNX 哈希、阈值和训练历史到 artifacts/model.json。|数值或标签不一致 → 不能继续作为合格模型使用。
+#电脑端|8 位训练后量化与 KModel 编译|03  浮点 ONNX → 适用于 K230 的模型二进制
+compile_kmodel.main|main() → version() + hashlib.sha256()|本次 nncase 和 nncase-kpu 均为 2.10.0。读取 artifacts/tomato.onnx 与同目录 model.json，校验版本与 ONNX 内容。|版本或摘要不一致 → 抛出 ValueError。
+compile_kmodel.main|nncase.CompileOptions()|target=k230，preprocess=True，RGB NCHW，uint8 输入 0–255，不交换红蓝通道。编译端均值 0、标准差 1，保留图内归一化，避免板端重复处理。
+compile_kmodel.choose_balanced|choose_balanced() → manifest(..., train)|校准只取训练集，种子 230。健康 32 张，非健康 32 张，九个病类各 3–4 张。校准阶段没有反向传播。|缺少病类或张数不满足要求 → 停止。
+common.model_input|load_rgb() → crop_rgb() → model_input()|当前校准用公开彩色照片中心方形区域，OpenCV 双线性缩放，再转连续的 NCHW uint8。每张 150,528 字节。没有模拟相机 RGB565，也没有真实蓝底校准图。
+compile_kmodel.main|PTQTensorOptions() → set_tensor_data([inputs])|设置 samples_count=64，quant_type 和 w_quant_type 均为 uint8。校准数据帮助编译器确定量化范围。CPU 分数计算仍用浮点，不据此声明全部算子都是整数。
+compile_kmodel.main|Compiler() → import_onnx() → use_ptq() → compile()|将 ONNX 网络和校准选项交给 nncase，在电脑端为 K230 目标编译。此处执行模型量化和转换，ZIP 只负责文件打包。
+compile_kmodel.main|gencode_tobytes() → write_bytes()|输出 deploy/tomato/tomato.kmodel，共 2,668,376 字节。ONNX 为 8,878,611 字节，文件体积减少约 69.9%。两者格式不同，不能据此推算板端内存或速度。|配套 model.json 写入模型 SHA-256、输入布局、PTQ 类型、版本和校准样本路径。
+#电脑端|组装部署包与离线核验|04  KModel 必须与配置、脚本、验证向量配套
+compile_kmodel.main|board.glob() → shutil.copy2()|复制板端 Python 源码。跳过 install_on_boot.py，board/main.py 改名为 tomato_manual.py。最终放在 deploy/tomato/，不会自动生成根目录启动脚本。
+compile_kmodel.main|session_for() → model_input() → tofile()|验证集每类前两张转为四个 check_*.bin，固定输入字节。用 ONNX Runtime 和 health_result() 生成 static_expected.json。模型、配置、9 个 Python 文件、4 个向量、1 个预期文件共 16 项。
+evaluate.run_public|独立评估 → run_public() → predict() → score_rows()|原公开测试 3,639 张，ONNX 漏检 27、误报 51、非健康召回 99.18%。此指标仅对应公开图片浮点分类。实拍用 run_field() 按叶片分组并单列拒拍结果。
+quant_audit.run_val|新增复核 → run_val() → rgb565_roundtrip() → compare()|保持 ONNX 和阈值不变，仅在缩放前模拟 RGB565 色深。2,893 张验证图有 39 张改判，漏检 14→33，误报 33→15。没有模拟光照、镜头或 AI2D 插值差异。
+quant_audit.run_kmodel|新增复核 → run_kmodel() → Simulator.run()|选 RGB565 浮点分数最接近 0.30 的 8 张，同一输入交给 KModel 模拟器，4 张改判，最大绝对分差 0.0714。两种模型在该组各错 3 张。|刻意选取临界样本，不能推算整体改判率。未据此改动阈值。
+manual_stage|人工打包 → ZipFile.read() + SHA-256|历史包 artifacts/K230D-tomato-SD-manual-r2.zip 含安装说明及 tomato/ 下 16 个文件。本次逐字节比对本地目录及 ZIP 全部一致。KEY0 入口是另一个文件，未打进这个 ZIP。
+#传输|模型如何进入 K230D 的 SD 卡|05  复盘以前的串口部署，仅读取代码即可审核
+manual_stage|manual_stage.py 顶层 → 检查文件、模型和量化参数|旧板只提供侧边 USB COM3。上传前校验 16 个文件、固定模型摘要、量化元数据和脚本语法。此前在板上确认没有 boot.py 并取得新增入口授权。|此脚本没有自动检查板上所有同名文件。当前已有入口，不应重跑写入脚本。
+board_link.__init__|Board.__init__() → query()|打开 CanMV IDE 串口协议，查固件版本响应与 ATK-DNK230D 硬件描述。USB 端口号会变化，COM3 只代表当时环境。|无版本回应或硬件描述不符 → 停止传输。
+board_link.put|Board.put() → send(0x20) → file_status(0xA0)|电脑解压读取每项文件，传目标相对名、块大小和 SHA-256。历史传输使用根目录临时文件，如 /sdcard/tm4cff_tomato.kmodel。板上不解压 ZIP。
+board_link.file_status|逐块 send(0x21) → file_status(0xA0) → 0xA1|每次最多 1,023 字节，逐块等状态 1024。整文件结束请求校验，期望 1031。先校验全部 16 项，再单独处理入口。|超时或异常状态 → 中止当前脚本，核实临时文件后再处理。历史上传曾重传一个脚本。
+key0_install|key0_install.py → 生成 key0_entry.py → Board.put()|从 pc/key0_entry.py.in 填入 16 个文件大小，保存 artifacts/key0_entry.py。此前单独写为 /sdcard/boot.py。没有把 tomato_manual.py 写成 /sdcard/main.py。|该脚本运行即写 boot.py，不检查同名文件。旧版 stage_boot()、install_on_boot.py 和 key0_debounce.py 均不属于现用入口。
+key0_entry._tomato_launch|首次按键 → exists() → os.mkdir() → os.rename()|首次按键自检时先核对原厂 main.py，再将 tm4cff_ 前缀文件逐个移入 /sdcard/tomato/ 并去掉前缀。目标模型最终是 /sdcard/tomato/tomato.kmodel。后续启动没有临时文件时只检查目标大小。|临时文件与目标并存、缺失或大小异常 → 停止番茄启动。大小检查无法发现等长替换。
+#板端|启动分支与自检|06  两个入口在 app.run() 汇合，检查范围不同
+key0_entry._tomato_key|固件执行 boot.py → _tomato_key()|FPIOA 将 34 号脚映射为 GPIO，上拉输入，低电平有效。先读一次，120 ms 后再读一次，两次都为低才进入 _tomato_launch()。|任一次为高 → 跳过番茄入口，正常情况下继续原厂 /sdcard/main.py。当前版本没有等待松键。
+key0_entry.factory_check|_tomato_launch() → factory_check()|等待 2.4 秒，先核对原厂文件 202,211 字节；支持 hashlib 时分块算 SHA-256。接着执行上节的文件移入与大小检查，插入 sys.path。|原厂不匹配 → 抛错。没有 hashlib 时仅检查长度。入口外层捕获 Exception 并打印。
+self_test.run|self_test.run() → GreenMeter.measure()|合成蓝底、绿色、棕色、反光与触边画面，验证拒拍、标签和 CSV 转义。目标前景 39,600 像素，绿色 19,600 像素，绿度 49.495%。
+static_check.run|static_check.run() → Classifier() → predict_tensor()|读取四个原始 uint8 张量，直接进行 KPU 推理，与 ONNX 预期比较。另用纯色帧调用 detect_health() 打印预处理分数。|入口检查 4 条、标签全部相同且各分差 ≤0.10。纯色分数仅打印，未设断言。
+key0_entry._tomato_launch|gc.collect() → nn.shrink_memory_pool() → factory_check()|释放自检临时资源，再查原厂脚本。最后 from app import run 并调用 run()。实时程序会重新创建分类器，自检和实时各加载一次模型。
+tomato_manual|并行入口 B · IDE 普通运行 tomato_manual.py|另一路由用户在空闲 IDE 中手动执行，插入 /sdcard/tomato 后直接调用 app.run()。要求文件已经就位，跳过按键判断、文件搬移、原厂检查和静态自检。|原厂菜单若不能停止，不应同时启动第二个程序。此项不是 KEY0 路径的下一步。
+#板端|初始化硬件与模型|07  从 SD 卡加载模型，启动主循环
+app.run|app.run() → os.exitpoint() → Sensor.reset()|开启退出检查。Sensor(width=1280,height=960)，输出设为 VGA 640×480 RGB565。_set_chn_fps() 请求 12 fps；主循环另有限频。配置值不等于实际帧率。
+app.run|Display.init() → MediaManager.init() → sensor.run()|ST7701，640×480，to_ide=False。创建一张复用 RGB565 处理帧，初始化 GreenMeter 和 Logger。按资源创建进度记录清理标志。
+classifier.__init__|Classifier.__init__() → json.load() → nn.kpu()|打开 /sdcard/tomato/model.json，读取版本、输出类型及 0.30 阈值。核对输入形状与阈值范围。kpu.load_kmodel(directory + '/tomato.kmodel') 从卡上加载二进制，要求一输入一输出。|实时初始化异常 → 打印 classifier unavailable，保留测量与显示。KEY0 路径如已在静态自检失败则不会走到此处。
+classifier.__init__|nn.ai2d() → set_dtype() → set_resize_param() → build()|NCHW uint8 到 NCHW uint8，双线性 half_pixel。输入 1×3×368×368，输出 1×3×224×224。分配 RGB888 图、CHW 数组和输出张量。固定构建一次缩放器。
+meter.__init__|GreenMeter.__init__() 与固定数组预算|测量用 3 张 368² RGB565 图共 812,544 B。复用帧 614,400 B，分类 RGB888 和 CHW 共 812,544 B，输出数组 150,528 B。显式载荷合计 2,390,016 B。|不含相机池、LCD、KPU 和临时张量。无法从 Python 堆剩余量判断全部内存。
+#板端|逐帧测量与拒拍分支|08  每轮先取干净图，合格才送模型
+app.run|while True → os.exitpoint() → ticks_diff()|用相邻 ticks_ms 差值累加运行时间。调用 sensor.snapshot(timeout=500)，成功后 copy_to(frame)，删除局部采集引用。|RuntimeError → 等 50 ms 再试；连续 3 次失败抛错退出。阻塞在底层时 Python 超时分支未必能执行。
+settings|读取 ROI 和 LAB 阈值|中心矩形 x=136、y=64、宽高 368，面积 135,424。蓝色、绿色、反光 LAB 范围及尺寸限制见 settings.py。初值尚需真实场景校准。
+meter.measure|GreenMeter.measure() → draw_image() → binary()|裁出原始 ROI，复制到 leaf，以 BLUE_LAB 取反得到非蓝前景。white_pixels() 统计白像素 L。|L 小于 1,000 → too_small；L 大于区域 92% → overfull。两者均跳过分类。
+meter.white_pixels|white_pixels() → get_histogram() → l_bins()|两档亮度直方图取白色占比，乘面积并四舍五入。全框白像素减去内缩 2 像素的白像素，得到边缘前景数。|边缘前景 ≥12 像素 → touches_edge。返回重新取景。
+meter.measure|work.binary() → b_and(leaf) → white_pixels()|对绿色和反光分别复用 work 图，与前景做交集。绿色像素 N，反光像素 H。计算使用原始帧，文字和边框尚未画入。
+decision.measure_counts|measure_counts(L,N,H,edge,area)|核验像素关系。合格时得到绿度 100×N/L 和可见投影 L，单位为像素。返回状态、绿度及计数。|N 或 H 大于 L → segmentation_invalid；H ≥ 10%×L → glare。任一拒拍均转到显示，分数为空。
+#板端|推理、分数与屏幕|09  368² RGB565 → 224² uint8 → 两个 logits
+app.run|判断 metrics.status 和 model|取景合格且模型可用时，调用 model.detect_health(frame)。其他路径直接进入 render()。|取景无效 → reframe；模型缺失 → model_unavailable，保留合格绿度。
+classifier.detect_health|detect_health() → frame.to_rgb888()|从未画字的处理帧裁同一 ROI，使用 ALLOC_REF 与 rgb_bytes 写入预分配 RGB888 缓冲。通过 to_numpy_ref() 对应视图，逐通道重排 HWC 到 NCHW。
+classifier.detect_health|nn.from_numpy(source) → resize.run()|每次输入数组 406,272 B，约 396.75 KiB。此处可能有原生复制。AI2D 把 368² 缩放为 224²，复用 output_tensor。归一化在模型图内完成。
+classifier.predict_tensor|predict_tensor() → set_input_tensor(0) → kpu.run()|读取 get_output_tensor(0).to_numpy().flatten()，输出两项分数，交给 health_result()。|捕获推理异常 → inference_error。连续 3 次后本场 model=None。一次成功清零计数。不可返回的底层死锁不在此分支内。
+decision.health_result|health_result() → math.exp() → label|CPU 校验两个有限数。logits 各减最大值后求指数，非健康指数除以两者之和。非健康分数 ≥ 0.30 判 1，否则 0。若显式配置概率输出则校验后直接取第二项。|detect_wilting() 与 detect_pest() 是预留函数，当前不执行枯萎或虫害识别。
+app.render|render() → Display.show_image()|先画框，后画状态、分数、绿度与投影像素。无效帧提示重新取景，分类异常显示分类不可用。屏幕渲染结束后计时，首次打印 TOMATO_LIVE。
+#板端|日志、循环与退出|10  成功帧、拒拍帧最终汇合
+logger.timing|Logger.timing()|每场仅缓存前 30 个成功分类帧。latency 从取帧前算到 show_image() 返回，不含 CSV、垃圾回收和限频等待。|拒拍与分类失败不进入 timing.csv，初始化或后期卡顿可能没有记录。
+logger.sample|每 10 秒 → Logger.sample() → prepare_session()|日志目录 /sdcard/tomato/logs/。首次写盘创建目录，读取 session_sequence.txt 中最大编号，加一并追加。按场次与秒数关联两张表。|未到采样时刻 → 直接进入垃圾回收和限频。长阻塞后不会补齐错过的每个时间点。
+logger.append|leaf_id() → csv_field() → append()|measurements.csv 保存投影、绿色像素、绿度。predictions.csv 保存分类、阈值、版本、耗时和状态。叶号取 sample.txt 首行前 64 字符。两表分开写。|OSError → 打印 log write，后续屏显记录失败。已写的第一张表不会自动回滚。
+logger.flush_timing|flush_timing() → TOMATO_SAMPLE|批量写 timing.csv；写前清空待写队列，部分失败可能丢记录。心跳列出采集、测量、推理、显示、日志耗时和 Python 空闲堆。|心跳只反映采样帧，缺失下一条不能直接判断崩溃函数。
+app.run|gc.collect() → ticks_diff() → sleep_ms() → 回到取帧|每轮补足 250 ms，应用处理最多约每秒 4 次。耗时超过 250 ms 不额外等待。|KeyboardInterrupt 或抛出异常 → 进入 finally。若固件失去响应，清理可能没有机会运行。
+app.run|finally → sensor.stop() → Display.deinit() → MediaManager.deinit()|按标志分层释放硬件资源。正常清理后，模型仍存在时清引用、回收并 shrink_memory_pool()。最后尝试 flush_timing()。清理异常可能跳过后续步骤。
+plot_logs.main|回到电脑 → pc.plot_logs.main()|从已导出的 measurements.csv 按场次生成绿度和投影曲线；如有 timing.csv，输出每场 n、中位数、P95、最大值。图表不能代表未记录的帧。

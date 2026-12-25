@@ -1,0 +1,7 @@
+gmodel_dump_dir\0/gmodel.bin
+1703808
+1840216
+2
+"gmodel_dump_dir\\0"
+4
+wait-key

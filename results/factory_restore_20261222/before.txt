@@ -1,0 +1,9 @@
+SD ['CanMV Sample', 'examples', 'libs', 'main.py', 'micropython', 'res', 'revision.txt', 'tp490c25d08d_health.kmodel', 'boot.py', 'tomato']
+main.py 8622 5ed59d4300216e11babbf4921969e947b6fde066d713f21e2dde75b921a34e50
+boot.py 2747 4164be762efe8149991821da43df795ee13a0a59fc8cbbe388024dba0ff4d423
+tp490c25d08d_health.kmodel 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+resources ['Photos', 'main.py', 'Fonts', 'APP']
+files ['check_1_1.bin', 'tomato_manual.py', 'decision.py', 'app.py', 'static_check.py', 'tomato.kmodel', 'logger.py', 'self_test.py', 'settings.py', 'meter.py', 'static_expected.json', 'check_0_0.bin', 'model.json', 'classifier.py', 'check_0_1.bin', 'check_1_0.bin', 'logs']
+logs ['session_sequence.txt', 'measurements.csv', 'predictions.csv', 'timing.csv']
+TOMATO_COMMAND_DONE
+MPY: soft reboot

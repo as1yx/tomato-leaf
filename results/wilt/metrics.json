@@ -1,0 +1,154 @@
+{
+  "pv_only_1": {
+    "training": {
+      "Wilt": 83,
+      "PlantVillage": 200
+    },
+    "Wilt": {
+      "n": 61,
+      "ok": 61,
+      "rate": 1.0,
+      "accepted_by_first": 55,
+      "cascade_correct": 55
+    },
+    "GrayMold": {
+      "n": 6,
+      "ok": 0,
+      "rate": 0.0,
+      "accepted_by_first": 6,
+      "cascade_correct": 0
+    },
+    "PlantVillage": {
+      "n": 100,
+      "ok": 100,
+      "rate": 1.0,
+      "accepted_by_first": 100,
+      "cascade_correct": 100
+    }
+  },
+  "mixed_1": {
+    "training": {
+      "Wilt": 83,
+      "GrayMold": 37,
+      "PlantVillage": 200
+    },
+    "Wilt": {
+      "n": 61,
+      "ok": 59,
+      "rate": 0.9672131147540983,
+      "accepted_by_first": 55,
+      "cascade_correct": 53
+    },
+    "GrayMold": {
+      "n": 6,
+      "ok": 5,
+      "rate": 0.8333333333333334,
+      "accepted_by_first": 6,
+      "cascade_correct": 5
+    },
+    "PlantVillage": {
+      "n": 100,
+      "ok": 100,
+      "rate": 1.0,
+      "accepted_by_first": 100,
+      "cascade_correct": 100
+    }
+  },
+  "context_only_1": {
+    "training": {
+      "Wilt": 83,
+      "GrayMold": 37
+    },
+    "Wilt": {
+      "n": 61,
+      "ok": 58,
+      "rate": 0.9508196721311475
+    },
+    "GrayMold": {
+      "n": 6,
+      "ok": 5,
+      "rate": 0.8333333333333334
+    },
+    "PlantVillage": {
+      "n": 0,
+      "ok": 0,
+      "rate": null
+    }
+  },
+  "pv_only_0": {
+    "training": {
+      "Wilt": 61,
+      "PlantVillage": 200
+    },
+    "Wilt": {
+      "n": 83,
+      "ok": 83,
+      "rate": 1.0,
+      "accepted_by_first": 78,
+      "cascade_correct": 78
+    },
+    "GrayMold": {
+      "n": 37,
+      "ok": 2,
+      "rate": 0.05405405405405406,
+      "accepted_by_first": 36,
+      "cascade_correct": 2
+    },
+    "PlantVillage": {
+      "n": 100,
+      "ok": 100,
+      "rate": 1.0,
+      "accepted_by_first": 100,
+      "cascade_correct": 100
+    }
+  },
+  "mixed_0": {
+    "training": {
+      "Wilt": 61,
+      "GrayMold": 6,
+      "PlantVillage": 200
+    },
+    "Wilt": {
+      "n": 83,
+      "ok": 83,
+      "rate": 1.0,
+      "accepted_by_first": 78,
+      "cascade_correct": 78
+    },
+    "GrayMold": {
+      "n": 37,
+      "ok": 24,
+      "rate": 0.6486486486486487,
+      "accepted_by_first": 36,
+      "cascade_correct": 23
+    },
+    "PlantVillage": {
+      "n": 100,
+      "ok": 100,
+      "rate": 1.0,
+      "accepted_by_first": 100,
+      "cascade_correct": 100
+    }
+  },
+  "context_only_0": {
+    "training": {
+      "Wilt": 61,
+      "GrayMold": 6
+    },
+    "Wilt": {
+      "n": 83,
+      "ok": 75,
+      "rate": 0.9036144578313253
+    },
+    "GrayMold": {
+      "n": 37,
+      "ok": 24,
+      "rate": 0.6486486486486487
+    },
+    "PlantVillage": {
+      "n": 0,
+      "ok": 0,
+      "rate": null
+    }
+  }
+}

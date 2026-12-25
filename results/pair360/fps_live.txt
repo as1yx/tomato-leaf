@@ -1,0 +1,18 @@
+Waiting for RESET
+D:\K230D-codex\results\pair360\fps_20261222_153428.csv
+find sensor gc2093_csi2, type 10, output 1280x960@90
+DETECTED 2 1280 960 60
+vb common pool count 3
+sensor(0), mode 0, buffer_num 4, buffer_size 0
+1  reframe 0 0
+20 2.029 reframe 0 0
+40 2.014 reframe 0 0
+60 2.007 reframe 0 0
+80 2.005 reframe 0 0
+100 2.004 reframe 0 0
+120 2.003 reframe 0 0
+140 2.003 reframe 0 0
+160 2.002 reframe 0 0
+180 2.002 reframe 0 0
+200 2.002 reframe 0 0
+Disconnected Write timeout

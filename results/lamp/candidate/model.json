@@ -1,0 +1,94 @@
+{
+  "model_version": "mbv2-lamp-03c28ecd3e5d",
+  "threshold": 0.38,
+  "labels": {
+    "0": "健康",
+    "1": "非健康"
+  },
+  "output_type": "logits",
+  "input_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "input": "RGB NCHW float32 0..255",
+  "normalization": "ImageNet normalization in ONNX graph",
+  "onnx_sha256": "03c28ecd3e5d5d47e45c265ff85928c17433761b88ae963524c496233830a17f",
+  "seed": 230,
+  "parameters": 1418690,
+  "validation": {
+    "epoch": 4,
+    "threshold": 0.38,
+    "tn": 246,
+    "fp": 2,
+    "fn": 3,
+    "tp": 2642,
+    "n": 2893,
+    "macro_f1": 0.9944971397680848,
+    "recall_unhealthy": 0.9988657844990548
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "threshold": 0.34,
+      "tn": 245,
+      "fp": 3,
+      "fn": 5,
+      "tp": 2640,
+      "n": 2893,
+      "macro_f1": 0.9912114418339014,
+      "recall_unhealthy": 0.998109640831758
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.46,
+      "tn": 246,
+      "fp": 2,
+      "fn": 4,
+      "tp": 2641,
+      "n": 2893,
+      "macro_f1": 0.9934085813754261,
+      "recall_unhealthy": 0.9984877126654065
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.35,
+      "tn": 243,
+      "fp": 5,
+      "fn": 3,
+      "tp": 2642,
+      "n": 2893,
+      "macro_f1": 0.9911469761093821,
+      "recall_unhealthy": 0.9988657844990548
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.38,
+      "tn": 246,
+      "fp": 2,
+      "fn": 3,
+      "tp": 2642,
+      "n": 2893,
+      "macro_f1": 0.9944971397680848,
+      "recall_unhealthy": 0.9988657844990548
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.37,
+      "tn": 245,
+      "fp": 3,
+      "fn": 3,
+      "tp": 2642,
+      "n": 2893,
+      "macro_f1": 0.9933845051527532,
+      "recall_unhealthy": 0.9988657844990548
+    }
+  ],
+  "onnx_parity": {
+    "images": 16,
+    "max_abs_logit_delta": 5.4836273193359375e-06
+  },
+  "pruning": "LAMP-inspired grouped channels, features 14-18, alignment 16",
+  "parent": "mobilenetv2-0336213e5cee"
+}

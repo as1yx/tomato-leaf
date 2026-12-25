@@ -1,0 +1,21 @@
+default 2
+TRY 2 1280 960 60
+ERR Can not found sensor on 2
+TRY 1 1280 960 60
+ERR Can not found sensor on 1
+TRY 0 1280 960 60
+ERR Can not found sensor on 0
+TRY 2 1280 960 30
+ERR Can not found sensor on 2
+TRY 1 1280 960 30
+ERR Can not found sensor on 1
+TRY 0 1280 960 30
+ERR Can not found sensor on 0
+TRY 2 1920 1080 30
+ERR Can not found sensor on 2
+TRY 1 1920 1080 30
+ERR Can not found sensor on 1
+TRY 0 1920 1080 30
+ERR Can not found sensor on 0
+TOMATO_COMMAND_DONE
+MPY: soft reboot

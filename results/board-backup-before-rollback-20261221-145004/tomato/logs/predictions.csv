@@ -1,0 +1,9 @@
+session,elapsed_s,leaf_id,label,score_unhealthy,threshold,model_version,latency_ms,status,framing_status
+bf5b08067334585e,10,,,,0.300000,mobilenetv2-0336213e5cee,111,reframe,touches_edge
+bf5b08067334585e,10,,,,0.300000,mobilenetv2-0336213e5cee,110,reframe,overfull
+bf5b08067334585e,10,,,,0.300000,mobilenetv2-0336213e5cee,120,reframe,overfull
+bf5b08067334585e,10,,,,0.300000,mobilenetv2-0336213e5cee,118,reframe,overfull
+bf5b08067334585e,10,,1,0.745306,0.300000,mobilenetv2-0336213e5cee,145,ok,ok
+bf5b08067334585e,10,,1,0.783326,0.300000,mobilenetv2-0336213e5cee,146,ok,ok
+bf5b08067334585e,10,,,,0.300000,mobilenetv2-0336213e5cee,134,reframe,overfull
+bf5b08067334585e,10,,,,0.300000,mobilenetv2-0336213e5cee,41,reframe,overfull

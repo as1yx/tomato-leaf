@@ -1,0 +1,10 @@
+ENV (sysname='rt-smart', nodename='rt-smart', release='v1.3-8dd764f', version='0295137e6 on 2025-07-31', machine='k230d_canmv_atk_dnk230d')
+RAM 4142240
+PREVIEW_START
+PREVIEW_ERROR <class 'RuntimeError'> Can not found sensor on 2
+Traceback (most recent call last):
+  File "<stdin>", line 29, in <module>
+  File "/sdcard/t3627cfcbc5fb.py", line 424, in run
+  File "media/sensor.py", line 1, in __init__
+RuntimeError: Can not found sensor on 2
+TOMATO_COMMAND_DONE

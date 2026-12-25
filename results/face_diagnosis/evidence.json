@@ -1,0 +1,85 @@
+{
+  "face_control_flow": {
+    "FPIOA": 118,
+    "Button": 119,
+    "np.fromfile": 132,
+    "anchors.reshape": 133,
+    "Sensor": 137,
+    "PipeLine": 138,
+    "pl.create": 139,
+    "FaceDetectionApp": 141,
+    "face_det.config_preprocess": 142,
+    "face_det.deinit": 170,
+    "pl.destroy": 171,
+    "os.exitpoint": 146,
+    "button0.is_pressing": 156,
+    "sys.print_exception": 168,
+    "ScopedTiming": 147,
+    "pl.get_frame": 148,
+    "face_det.run": 149,
+    "face_det.draw_result": 153,
+    "pl.show_image": 154,
+    "gc.collect": 155,
+    "machine.reset": 166,
+    "print": 152,
+    "open": 158,
+    "f.read": 163,
+    "f.write": 165,
+    "os.remove": 159
+  },
+  "camera_buffers_per_channel_assumed": 6,
+  "estimated_selected_pools": {
+    "face_backup": {
+      "frame_bytes": 3686400,
+      "rgb_pool": 22118400,
+      "yuv_pool": 2777088,
+      "ide_pool": 2457600,
+      "display_pool": 3686400,
+      "subtotal_mib": 29.602
+    },
+    "face_vendor_web": {
+      "frame_bytes": 691200,
+      "rgb_pool": 4153344,
+      "yuv_pool": 2777088,
+      "ide_pool": 2457600,
+      "display_pool": 3686400,
+      "subtotal_mib": 12.469
+    },
+    "tomato_r2": {
+      "frame_bytes": 921600,
+      "rgb_pool": 5529600,
+      "yuv_pool": 0,
+      "ide_pool": 0,
+      "display_pool": 3686400,
+      "subtotal_mib": 8.789
+    }
+  },
+  "probe": {
+    "board_baseline_raw": {
+      "last": [
+        "63",
+        "12692",
+        "capture end"
+      ],
+      "since_first_capture_ms": 10370,
+      "last_completed": [
+        "62",
+        "12681",
+        "show end"
+      ]
+    },
+    "board_baseline_probe": {
+      "last": [
+        "33",
+        "7737",
+        "capture end"
+      ],
+      "since_first_capture_ms": 5417,
+      "last_completed": [
+        "32",
+        "7713",
+        "show end"
+      ]
+    }
+  }
+}

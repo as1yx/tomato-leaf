@@ -1,0 +1,3 @@
+VERIFIED 202211 6f07c109557509a7db788de4ec49bebda9600a5f25784fc6831965bc62b1e9db /sdcard/backup_app_20261222/face_try2.bak
+TOMATO_COMMAND_DONE
+MPY: soft reboot

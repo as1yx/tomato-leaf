@@ -1,0 +1,139 @@
+{
+  "model_version": "mbv2-lamp-03c28ecd3e5d",
+  "threshold": 0.38,
+  "model": {
+    "tn": 326,
+    "fp": 4,
+    "fn": 2,
+    "tp": 3307,
+    "n": 3639,
+    "macro_f1": 0.9949875572778446,
+    "recall_unhealthy": 0.9993955877908733,
+    "total": 3639,
+    "rejected": 0,
+    "rejected_unhealthy": 0
+  },
+  "by_original_label": {
+    "Tomato___Bacterial_spot": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 436,
+      "n": 436,
+      "macro_f1": 0.5,
+      "recall_unhealthy": 1.0,
+      "total": 436,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___Early_blight": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 215,
+      "n": 215,
+      "macro_f1": 0.5,
+      "recall_unhealthy": 1.0,
+      "total": 215,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___Late_blight": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 375,
+      "n": 375,
+      "macro_f1": 0.5,
+      "recall_unhealthy": 1.0,
+      "total": 375,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___Leaf_Mold": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 172,
+      "n": 172,
+      "macro_f1": 0.5,
+      "recall_unhealthy": 1.0,
+      "total": 172,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 337,
+      "n": 337,
+      "macro_f1": 0.5,
+      "recall_unhealthy": 1.0,
+      "total": 337,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 320,
+      "n": 320,
+      "macro_f1": 0.5,
+      "recall_unhealthy": 1.0,
+      "total": 320,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___Target_Spot": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 2,
+      "tp": 286,
+      "n": 288,
+      "macro_f1": 0.49825783972125437,
+      "recall_unhealthy": 0.9930555555555556,
+      "total": 288,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 1100,
+      "n": 1100,
+      "macro_f1": 0.5,
+      "recall_unhealthy": 1.0,
+      "total": 1100,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 66,
+      "n": 66,
+      "macro_f1": 0.5,
+      "recall_unhealthy": 1.0,
+      "total": 66,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    },
+    "Tomato___healthy": {
+      "tn": 326,
+      "fp": 4,
+      "fn": 0,
+      "tp": 0,
+      "n": 330,
+      "macro_f1": 0.4969512195121951,
+      "recall_unhealthy": null,
+      "total": 330,
+      "rejected": 0,
+      "rejected_unhealthy": 0
+    }
+  },
+  "green_baseline": "requires a controlled blue background and separately labeled calibration leaves"
+}

@@ -1,0 +1,31 @@
+CanMV 0295137e6(based on Micropython e00a144) on 2025-07-31; k230d_canmv_atk_dnk230d with K230D
+MENU 6f07c109557509a7db788de4ec49bebda9600a5f25784fc6831965bc62b1e9db
+MAIN 9078dbcc3ad409848adf6610abf9b0ca4d6dbe8c242258557b896b8c3c0a940e
+GUESS 9078dbcc3ad409848adf6610abf9b0ca4d6dbe8c242258557b896b8c3c0a940e
+boot.py present False
+PATH CanMV Sample/APP/AI Hub/finger_guessing.py
+268 self.hand_det=HandDetApp(self.hand_det_kmodel,self.labels,model_input_size=self.det_input_size,anchors=self.anchors,confidence_threshold=self.confidence_th
+269 self.hand_kp=HandKPClassApp(self.hand_kp_kmodel,model_input_size=self.kp_input_size,rgb888p_size=self.rgb888p_size,display_size=self.display_size)
+324 time.sleep_ms(2000)
+389 display_size=[640,480]
+396 rgb888p_size=[1024,768]
+397 hand_det_input_size=[512,512]
+398 hand_kp_input_size=[256,256]
+407 sensor=Sensor(width=1280,height=960)
+408 pl=PipeLine(rgb888p_size=rgb888p_size,display_size=display_size,display_mode=display_mode)
+409 pl.create(sensor=sensor)
+421 ifbutton0.is_pressing():
+PATH libs/PipeLine.py
+64 Display.init(Display.ST7701,osd_num=self.osd_layer_num,to_ide=True)
+66 Display.init(Display.ST7701,width=self.display_size[0],height=self.display_size[1],osd_num=self.osd_layer_num,to_ide=True)
+76 Display.init(Display.ST7701,osd_num=self.osd_layer_num,to_ide=True)
+78 Display.init(Display.ST7701,width=self.display_size[0],height=self.display_size[1],osd_num=self.osd_layer_num,to_ide=True)
+91 self.sensor.set_framesize(w=self.display_size[0],h=self.display_size[1])
+94 self.sensor.set_framesize(w=self.rgb888p_size[0],h=self.rgb888p_size[1],chn=CAM_CHN_ID_2)
+132 time.sleep_ms(50)
+FILE t3627cfcbc5fb_health.kmodel 473c7483c5462511a63af4ffd953c61098a6cc0c0ea2f27ab38b81e05a522300
+FILE t3627cfcbc5fb_wilt.kmodel 21f29e2461922d38520913a3164d75044da360def4ef0f492cf76cbb1db99a7d
+FILE t3627cfcbc5fb.py b1238daaa89560842be72341f54c8de38b78969522382be412672f79afca4fe9
+FILE t3627cfcbc5fb_manual.py c72b17c394b040c18529eec10b698710e3553d98a7f1a7bea60ad2a17c18e670
+IMPORT 640 360 (160, 84, 320, 320) ('t3627cfcbc5fb_health.kmodel', 't3627cfcbc5fb_wilt.kmodel')
+TOMATO_COMMAND_DONE
